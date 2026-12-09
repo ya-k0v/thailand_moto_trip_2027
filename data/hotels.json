@@ -13,7 +13,13 @@
         2200
       ],
       "location": "Pattaya",
-      "note": "No exact property selected yet. 1 Jan is a New Year holiday date; compare live review quality, noise, air conditioning and secure parking before choosing. Price is a search cap, not a quote."
+      "note": "No exact property selected yet. 1 Jan is a New Year holiday date; compare live review quality, noise, air conditioning and secure parking before choosing. Price is a search cap, not a quote.",
+      "google_maps_query": "Pattaya budget guesthouse, Pattaya, Thailand",
+      "map_coordinates_lat_lon": [
+        12.925,
+        100.858
+      ],
+      "map_coordinate_accuracy": "not selected; area marker only"
     },
     {
       "date": "2027-01-02",
@@ -32,7 +38,13 @@
         "reviews": 8276,
         "platform": "Booking.com external aggregated reviews",
         "note": "External aggregated score, not Booking.com first-party reviews; budget option, weaker quality signal."
-      }
+      },
+      "google_maps_query": "B2 Jomtien Pattaya Boutique & Budget Hotel, 65/22 Soi Na Jom Tien 2, Na Chom Thian, Chon Buri, Thailand",
+      "map_coordinates_lat_lon": [
+        12.8716,
+        100.9025
+      ],
+      "map_coordinate_accuracy": "approximate marker; named Google Maps search"
     },
     {
       "date": "2027-01-03",
@@ -51,7 +63,13 @@
         "reviews": 578,
         "platform": "Booking.com",
         "note": "Cleanliness 9.1, comfort 9.1, value 8.5; free on-site parking."
-      }
+      },
+      "google_maps_query": "U Pattaya Hotel, 70/14 Moo 8, Bang Sare, Sattahip, Chon Buri, Thailand",
+      "map_coordinates_lat_lon": [
+        12.768,
+        100.897
+      ],
+      "map_coordinate_accuracy": "approximate marker; named Google Maps search"
     },
     {
       "date": "2027-01-04",
@@ -70,7 +88,13 @@
         "reviews": 595,
         "platform": "Booking.com",
         "note": "Facilities 8.7, cleanliness 8.9, value 8.2; free parking and 3 pools."
-      }
+      },
+      "google_maps_query": "Rayong Marriott Resort & Spa, 99/5 Moo 2, Pae-Klaeng-Kram Road, Chakphong, Klaeng, Rayong, Thailand",
+      "map_coordinates_lat_lon": [
+        12.635,
+        101.542
+      ],
+      "map_coordinate_accuracy": "approximate marker; named Google Maps search"
     },
     {
       "date": "2027-01-05",
@@ -89,7 +113,13 @@
         "reviews": 1041,
         "platform": "Booking.com",
         "note": "Location 9.4, value 8.3; private Thai-style wooden bungalows on Tubtim Beach."
-      }
+      },
+      "google_maps_query": "Samed Tubtim Resort, 13/15 Moo 4, Koh Samet, Phe, Rayong, Thailand",
+      "map_coordinates_lat_lon": [
+        12.56778,
+        101.45472
+      ],
+      "map_coordinate_accuracy": "resort-area marker; named Google Maps search"
     },
     {
       "date": "2027-01-06",
@@ -108,7 +138,13 @@
         "reviews": 1575,
         "platform": "Booking.com external aggregated reviews",
         "note": "External aggregated score, not first-party Booking.com reviews."
-      }
+      },
+      "google_maps_query": "Rangsiya Boutique Hotel, 36/1 Witchaya Alley, Wat Mai, Chanthaburi, Thailand",
+      "map_coordinates_lat_lon": [
+        12.61,
+        102.107
+      ],
+      "map_coordinate_accuracy": "approximate marker; named Google Maps search"
     },
     {
       "date": "2027-01-07",
@@ -127,7 +163,13 @@
         "reviews": 99,
         "platform": "Google Hotels",
         "note": "Air conditioning, pool, free parking; relatively small review sample."
-      }
+      },
+      "google_maps_query": "Bengees Pool Bungalows, 12.669824, 101.643637",
+      "map_coordinates_lat_lon": [
+        12.669824,
+        101.643637
+      ],
+      "map_coordinate_accuracy": "property coordinates"
     },
     {
       "date": "2027-01-08",
@@ -146,7 +188,18 @@
         "reviews": 1470,
         "platform": "Booking.com",
         "note": "Cleanliness 9.1, value 8.9; convenient for On Nut/Bang Chak."
-      }
+      },
+      "google_maps_query": "Hotel Amber Sukhumvit 85, 8 Sukhumvit 85 Alley, Bang Chak, Bangkok, Thailand",
+      "map_coordinates_lat_lon": [
+        13.699,
+        100.608
+      ],
+      "map_coordinate_accuracy": "approximate marker; named Google Maps search"
     }
-  ]
+  ],
+  "currency_reference": {
+    "checked_on": "2026-12-09",
+    "thb_per_eur": 36.885,
+    "rub_per_thb": 2.4419
+  }
 }
