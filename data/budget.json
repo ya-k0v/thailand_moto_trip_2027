@@ -1,0 +1,36 @@
+{
+  "currency": "THB",
+  "hotel_estimate": {
+    "min": 38000,
+    "max": 46000,
+    "status": "estimate",
+    "basis": "Previous planning estimate; individual exact-date hotel availability and final taxes require rechecking."
+  },
+  "motorcycle_rental": {
+    "amount": 8520,
+    "status": "confirmed",
+    "includes": [
+      "8 rental days: 7560 THB",
+      "delivery and collection: 960 THB",
+      "VAT included"
+    ]
+  },
+  "refundable_deposit": {
+    "amount": 5000,
+    "status": "confirmed",
+    "excluded_from_trip_cost": true
+  },
+  "excluded_costs": [
+    "food",
+    "fuel",
+    "ferries",
+    "national park fees",
+    "parking",
+    "activities"
+  ],
+  "rub_exchange": {
+    "rate": 2.43869,
+    "checked_on": "2026-12-09",
+    "status": "historical snapshot; refresh before quoting current conversion"
+  }
+}
