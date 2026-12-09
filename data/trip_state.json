@@ -272,8 +272,8 @@
       75000
     ],
     "estimated_ground_total_thb": [
-      47420,
-      73120
+      48420,
+      69120
     ],
     "hotel_estimate_min_thb": 17900,
     "hotel_estimate_max_thb": 26100,
@@ -299,6 +299,10 @@
       "contingency": [
         4000,
         6000
+      ],
+      "sim_and_travel_insurance": [
+        1000,
+        2000
       ]
     },
     "exclusions": [
