@@ -100,7 +100,7 @@ const stops=[
 ];
 const iconFor=c=>L.divIcon({className:'',html:`<div style="width:15px;height:15px;border:3px solid white;border-radius:50%;background:${c};box-shadow:0 1px 7px #18342d88"></div>`,iconSize:[15,15],iconAnchor:[7,7]});
 const pinColors={base:'#123c38',hotel:'#1d6256',nature:'#df8956',island:'#6688a0'};
-stops.forEach((s,i)=>{const marker=L.marker(s.p,{icon:iconFor(pinColors[s.t])}).addTo(map);const coords=s.p.map(v=>Number(v).toFixed(6)).join(', ');const target=s.g?'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(s.g):'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(coords);marker.bindPopup(`<b>${i+1}. ${s.n}</b><br>${s.d}<br><small>${coords}</small><br><a href="${target}" target="_blank" rel="noopener">Открыть точку в Google Maps ↗</a>`);marker.on('click',()=>window.open(target,'_blank','noopener'));});
+stops.forEach((s,i)=>{const marker=L.marker(s.p,{icon:iconFor(pinColors[s.t])}).addTo(map);const coords=s.p.map(v=>Number(v).toFixed(6)).join(', ');const target=s.g?'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(s.g):'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(coords);marker.bindPopup(`<b>${i+1}. ${s.n}</b><br>${s.d}<br><small>Координаты: ${coords}${s.t==='hotel'&&s.n!=='Bengees Pool Bungalows'?' · метка ориентировочная':''}</small><br><a href="${target}" target="_blank" rel="noopener">Открыть точку в Google Maps ↗</a>`);marker.on('click',()=>window.open(target,'_blank','noopener'));});
 const routes=[
 {name:'01 · Bangkok → Bang Saen → Pattaya',kind:'out',ids:[0,1,2,3]},
 {name:'02 · Pattaya hotel → Bali Hai Pier (ADV 350, park on mainland)',kind:'local',ids:[6,4]},
