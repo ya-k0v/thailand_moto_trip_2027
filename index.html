@@ -75,7 +75,7 @@ const stops=[
 {n:'Khao Sam Muk Viewpoint',d:'Смотровая площадка · 1 января',p:[13.315,100.91],t:'nature'},
 {n:'Pattaya budget guesthouse area (approx.)',d:'Ночь 1 · бюджетный guesthouse, точный адрес выберем по наличию',p:[12.925,100.858],t:'hotel'},
 {n:'Bali Hai Pier · Koh Larn ferry',d:'Паром на Ко Лан · 2 января',p:[12.928,100.871],t:'island'},
-{n:'Koh Larn · Tawaen Beach',d:'Островная точка · без арендованного мотоцикла',p:[12.924,100.785],t:'island'},
+{n:'Koh Larn · Tawaen Beach',d:'Пляж и отдельный пирс · местный songthaew или пешком',p:[12.9254,100.77809],t:'island'},
 {n:'Pattaya / Jomtien simple hotel area (approx.)',d:'Ночь 2 · простой современный отель, точный адрес уточнить',p:[12.925,100.858],t:'hotel'},
 {n:'Khao Chi Chan',d:'Buddha Mountain · 3 января',p:[12.765,100.965],t:'nature'},
 {n:'Nong Nooch Tropical Garden',d:'Тропический сад · 3 января',p:[12.765,100.933],t:'nature'},
@@ -97,7 +97,8 @@ const stops=[
 {n:'Rayong Botanical Garden',d:'Лес мелалеуки и водно-болотные угодья · 8 января',p:[12.64917,101.54861],t:'nature'},
 {n:'Yom Chinda Road · Rayong Old Town',d:'Старый квартал · 8 января',p:[12.67792,101.28071],t:'nature'},
 {n:'Hotel Amber Sukhumvit 85 · Bangkok',d:'Ночь 8 · 8 января',p:[13.699,100.608],t:'hotel'},
-{n:'Koh Larn · Na Baan Pier',d:'Причал прибытия пассажирского парома · 2 января',p:[12.923,100.782],t:'island'},
+{n:'Koh Larn · Na Baan Pier',d:'Главный пассажирский причал · 2 января',p:[12.9224635,100.7901561],t:'island'},
+{n:'Koh Larn · Tien Beach',d:'Более спокойный пляж на западном берегу · songthaew и короткий пеший подход',p:[12.91905,100.76974],t:'island'},
 {n:'PTT Station Jomtien',d:'АЗС · рейтинг 4,2/5 · 756 отзывов · Sukhumvit Road, Pattaya',p:[12.9436,100.90365],t:'fuel'},
 {n:'PTT Station Bang Sare',d:'АЗС · рейтинг 4,1/5 · 480 отзывов · 133/1 Moo 8, Bang Sare',p:[12.75918,100.90320],t:'fuel'},
 {n:'PTT Station Khao Din–Klaeng',d:'АЗС · рейтинг 4,2/5 · 382 отзыва · 45/2 Moo 6, Thung Khwai Kin',p:[12.7851,101.6859],t:'fuel'},
@@ -124,7 +125,8 @@ layer.addTo(map);layers[r.name]=layer;ok++;}catch(err){bad++;console.warn('OSRM 
 status.textContent='Дорожные линии: '+ok+'/'+routes.length+' построено'+(bad?' · ошибок: '+bad:'')+' · отдельно: паром и местный транспорт на Ко Лан; профиль авто не подтверждает мото-доступ.';}
 Promise.all(routes.map(draw)).then(()=>{if(Object.keys(layers).length)L.control.layers(null,layers,{collapsed:true,position:'topright'}).addTo(map);});
 const ferryKohLarn=L.polyline([stops[4].p,stops[27].p],{color:'#6688a0',weight:4,dashArray:'5 8'}).addTo(map).bindPopup('02 · Пассажирский паром Bali Hai Pier → Na Baan Pier · схема, расписание проверить перед поездкой');layers['02 · Паром Bali Hai → Na Baan']=ferryKohLarn;
-const islandLocal=L.polyline([stops[27].p,stops[5].p],{color:'#9b6db5',weight:4,dashArray:'2 7'}).addTo(map).bindPopup('02 · Na Baan → Tawaen Beach · пешком или местный songthaew, не арендованный мотоцикл');layers['02 · Пешком / songthaew на Ко Лан']=islandLocal;
+const islandLocal=L.polyline([stops[27].p,stops[5].p],{color:'#9b6db5',weight:4,dashArray:'2 7'}).addTo(map).bindPopup('02 · Na Baan → Tawaen Beach · пешком или местный songthaew, схема местного перемещения');layers['02 · Na Baan → Tawaen · пешком / songthaew']=islandLocal;
+const islandTien=L.polyline([stops[27].p,stops[28].p],{color:'#9b6db5',weight:4,dashArray:'2 7'}).addTo(map).bindPopup('02 · Na Baan → Tien Beach · местный songthaew + короткий пеший подход, схема');layers['02 · Na Baan → Tien · songthaew / пешком']=islandTien;
 L.polyline([stops[14].p,stops[15].p],{color:'#6688a0',weight:3,dashArray:'4 8'}).addTo(map).bindPopup('Катер Ban Phe → Koh Samet · схематично');
 map.fitBounds(L.latLngBounds(stops.map(s=>s.p)),{padding:[24,24]});
 </script>
