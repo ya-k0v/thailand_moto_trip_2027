@@ -43,6 +43,48 @@
       "url": "https://project-osrm.org/docs/v26.5.0/http",
       "checked_on": "2026-12-09",
       "note": "Site requests road-following GeoJSON from public OSRM driving profile; car routing does not certify motorcycle access."
+    },
+    {
+      "topic": "Samed Tubtim Resort wooden beach bungalows and room types",
+      "url": "https://www.samedtubtim.com/contact/",
+      "checked_on": "2026-12-09",
+      "note": "Official contact/location page for Ao Tubtim; property is a bungalow-style stay. Published third-party guide gives approximate starting rates; Jan 5 exact availability not verified."
+    },
+    {
+      "topic": "Samed Tubtim Resort review and amenities summary",
+      "url": "https://www.google.com/travel/hotels/entity/ChoI1ruuoPzH9P3oARoNL2cvMTFidG0wdHJkdBAB",
+      "checked_on": "2026-12-09",
+      "note": "Google Hotels listing shows beachfront access, free breakfast and air conditioning; property is a bungalow-style stay, not luxury."
+    },
+    {
+      "topic": "Rangsiya Boutique Hotel Chanthaburi guest feedback",
+      "url": "https://www.google.com/maps/search/?api=1&query=Rangsiya+Boutique+Hotel+Chanthaburi",
+      "checked_on": "2026-12-09",
+      "note": "Business listing surfaced rating 4.6/5 from 278 reviews and a small boutique-style property near the waterfront; exact price not verified."
+    },
+    {
+      "topic": "Bengees Pool Bungalows guest feedback and room style",
+      "url": "https://www.google.com/maps/search/?api=1&query=Bengees+Pool+Bungalows+Kram+Rayong",
+      "checked_on": "2026-12-09",
+      "note": "Business listing surfaced rating 4.9/5 from 100 reviews; bungalow/guesthouse with pool, near Ao Khai/Mae Phim by short ride; advertised entry prices around THB 1,200, exact-date rate unverified."
+    },
+    {
+      "topic": "U Pattaya guest feedback",
+      "url": "https://www.google.com/maps/search/?api=1&query=U+Pattaya+Hotel",
+      "checked_on": "2026-12-09",
+      "note": "Business listing surfaced rating 4.6/5 from 1,234 reviews; boutique beachfront resort used as the main splurge night."
+    },
+    {
+      "topic": "Pattaya January 2027 rate context",
+      "url": "https://helloaxel.com/en/hotels/destinations/pattaya",
+      "checked_on": "2026-12-09",
+      "note": "Published January 2027 market rate overview; Jan 1 is a holiday date and pricing varies sharply by property and date."
+    },
+    {
+      "topic": "Rayong hotel price and category comparison",
+      "url": "https://www.thailandaddict.com/en/top10-hotels-rayong",
+      "checked_on": "2026-12-09",
+      "note": "Comparison gives approximate from-rates including Marriott and Tubtim Resort; not exact-date quotations."
     }
   ]
 }
