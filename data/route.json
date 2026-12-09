@@ -30,7 +30,10 @@
       "stops": [
         "Amari Pattaya",
         "Bali Hai Pier",
-        "Koh Larn / Tawaen Beach"
+        "Koh Larn / Tawaen Beach",
+        "Na Baan Pier",
+        "Tawaen Beach",
+        "Tien Beach"
       ],
       "overnight": "Amari Pattaya",
       "route_type": "motorcycle-to-pier-plus-ferry-and-island-local-transport",
@@ -403,8 +406,8 @@
               100.871
             ],
             [
-              12.923,
-              100.782
+              12.9224635,
+              100.7901561
             ]
           ],
           "style": "blue dashed"
@@ -415,15 +418,32 @@
           "to": "Tawaen Beach",
           "coordinates_lat_lon": [
             [
-              12.923,
-              100.782
+              12.9224635,
+              100.7901561
             ],
             [
-              12.924,
-              100.785
+              12.9254,
+              100.77809
             ]
           ],
           "style": "purple dotted"
+        },
+        {
+          "mode": "songthaew_plus_walk",
+          "from": "Na Baan Pier",
+          "to": "Tien Beach",
+          "coordinates_lat_lon": [
+            [
+              12.9224635,
+              100.7901561
+            ],
+            [
+              12.91905,
+              100.76974
+            ]
+          ],
+          "style": "purple dotted",
+          "note": "Schematic local transfer, not a road or walking navigation track."
         }
       ]
     }
