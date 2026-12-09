@@ -8,15 +8,28 @@
     "nights": 8
   },
   "status": "planning",
-  "route_direction": "east",
+  "route_direction": "circular-eastbound-and-coastal-return",
   "route_summary": [
     "Bangkok",
+    "Bang Saen",
     "Pattaya",
     "Koh Larn",
-    "Bang Saray",
+    "Khao Chi Chan",
+    "Nong Nooch / Bang Saray",
+    "Sattahip",
+    "Khao Chamao",
     "Rayong",
+    "Tung Prong Thong",
     "Koh Samet",
+    "Mae Phim",
+    "Chao Lao",
     "Chanthaburi",
+    "Phlio Waterfall",
+    "Khung Kraben Bay",
+    "Noen Nangphaya",
+    "Klaeng / Mae Phim",
+    "Rayong Botanical Garden",
+    "Yom Chinda Old Town",
     "Bangkok"
   ],
   "motorcycle": {
@@ -117,12 +130,12 @@
     {
       "date": "2027-01-07",
       "night": 7,
-      "name": "Peggy's Cove Resort",
-      "location": "Chanthaburi coast",
+      "name": "Mercure Rayong Lomtalay Villas & Resort",
+      "location": "Mae Phim / Klaeng, Rayong",
       "status": "proposed",
-      "price_min_thb": 1600,
-      "price_max_thb": 2000,
-      "price_basis": "estimate per room per night for two"
+      "price_min_thb": 2700,
+      "price_max_thb": 4200,
+      "price_basis": "Planning estimate; Expedia surfaced a 7–8 Jan 2027 listing around USD 85 incl. taxes; recheck final THB rate and availability."
     },
     {
       "date": "2027-01-08",
@@ -189,12 +202,60 @@
       "date": "2027-01-07",
       "type": "viewpoint",
       "status": "proposed"
+    },
+    {
+      "name": "Bang Saen Beach",
+      "date": "2027-01-01",
+      "type": "beach",
+      "status": "proposed"
+    },
+    {
+      "name": "Khao Sam Muk Viewpoint",
+      "date": "2027-01-01",
+      "type": "viewpoint",
+      "status": "proposed"
+    },
+    {
+      "name": "Khao Chi Chan",
+      "date": "2027-01-03",
+      "type": "viewpoint",
+      "status": "proposed"
+    },
+    {
+      "name": "Sattahip coast / Khao Laem Pu Chao area",
+      "date": "2027-01-04",
+      "type": "coast_viewpoint",
+      "status": "proposed"
+    },
+    {
+      "name": "Laem Mae Phim Beach",
+      "date": "2027-01-06",
+      "type": "beach",
+      "status": "proposed"
+    },
+    {
+      "name": "Chao Lao Beach",
+      "date": "2027-01-06",
+      "type": "beach",
+      "status": "proposed"
+    },
+    {
+      "name": "Rayong Botanical Garden",
+      "date": "2027-01-08",
+      "type": "wetland_forest",
+      "status": "proposed"
+    },
+    {
+      "name": "Yom Chinda Road / Rayong Old Town",
+      "date": "2027-01-08",
+      "type": "historic_district",
+      "status": "proposed"
     }
   ],
   "budget": {
     "currency": "THB",
-    "hotel_estimate_min_thb": 38000,
-    "hotel_estimate_max_thb": 46000,
+    "hotel_estimate_min_thb": 39100,
+    "hotel_estimate_max_thb": 48200,
     "rental_total_thb": 8520,
     "refundable_deposit_thb": 5000,
     "exchange_rate_rub_per_thb": 2.43869,
@@ -213,6 +274,8 @@
     "All 8 hotels are proposed, not confirmed bookings.",
     "Motorcycle must not be routed onto Motorway 7 or roads prohibited to motorcycles.",
     "Island transfers are separate from road mileage.",
-    "Road distances shown in the existing HTML are rough estimates, not verified motorcycle routing."
+    "Road distances shown in the existing HTML are rough estimates, not verified motorcycle routing.",
+    "The return is split: 7 Jan Chanthaburi coast to Mae Phim/Klaeng, 8 Jan via Rayong Botanical Garden and Yom Chinda to Bangkok.",
+    "Map road geometry uses OSRM car profile and does not certify motorcycle access; verify restrictions before riding."
   ]
 }

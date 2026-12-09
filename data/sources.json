@@ -13,6 +13,36 @@
       "url": "https://bkkbike.com/ru/faq",
       "checked_on": "2026-12-09",
       "note": "FAQ previously reviewed; obtain written confirmation for trip-specific mileage, insurance and geographic coverage."
+    },
+    {
+      "topic": "Chaloem Burapha Chonlathit coastal road and Chanthaburi–Rayong scenic itinerary",
+      "url": "https://www.thailandaddict.com/en/chanthaburi-rayong-plan",
+      "checked_on": "2026-12-09",
+      "note": "Travel itinerary describes the scenic coastal route via Noen Nangphaya, Khung Kraben Bay and Pak Nam Prasae."
+    },
+    {
+      "topic": "Mercure Rayong Lomtalay location and secure parking",
+      "url": "https://all.accor.com/hotel/B2E7/index.en.shtml",
+      "checked_on": "2026-12-09",
+      "note": "Official Accor GPS 12.6451,101.63208; private parking with CCTV, controlled access, lighting and patrols."
+    },
+    {
+      "topic": "Rayong Botanical Garden coordinates",
+      "url": "https://doi.nrct.go.th/ListDoi/Download/654668?Resolve_DOI=10.14456%2Fnujst.2021.17",
+      "checked_on": "2026-12-09",
+      "note": "Research paper gives study-area coordinates 12°38′57″N,101°32′55″E."
+    },
+    {
+      "topic": "Yom Chinda Road coordinates",
+      "url": "https://www.thailandee.com/en/visit-thailand/yomjinda-road-old-town-rayong-582",
+      "checked_on": "2026-12-09",
+      "note": "Coordinates 12.677924,101.280709 and historic old-town description."
+    },
+    {
+      "topic": "OSRM route geometry",
+      "url": "https://project-osrm.org/docs/v26.5.0/http",
+      "checked_on": "2026-12-09",
+      "note": "Site requests road-following GeoJSON from public OSRM driving profile; car routing does not certify motorcycle access."
     }
   ]
 }

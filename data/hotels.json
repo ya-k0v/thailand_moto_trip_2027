@@ -56,12 +56,14 @@
     },
     {
       "date": "2027-01-07",
-      "name": "Peggy's Cove Resort",
+      "name": "Mercure Rayong Lomtalay Villas & Resort",
       "status": "proposed",
       "price_thb": [
-        1600,
-        2000
-      ]
+        2700,
+        4200
+      ],
+      "parking": "Accor lists private parking with controlled access, CCTV, lighting and patrols.",
+      "note": "Search surfaced a Jan 7–8 2027 listing; exact THB price and availability not confirmed."
     },
     {
       "date": "2027-01-08",

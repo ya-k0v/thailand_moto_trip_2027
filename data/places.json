@@ -44,6 +44,46 @@
       "name": "Noen Nangphaya Viewpoint",
       "kind": "viewpoint",
       "day": 7
+    },
+    {
+      "name": "Bang Saen Beach",
+      "kind": "beach",
+      "day": 1
+    },
+    {
+      "name": "Khao Sam Muk Viewpoint",
+      "kind": "viewpoint",
+      "day": 1
+    },
+    {
+      "name": "Khao Chi Chan",
+      "kind": "viewpoint",
+      "day": 3
+    },
+    {
+      "name": "Sattahip coast / Khao Laem Pu Chao area",
+      "kind": "coast_viewpoint",
+      "day": 4
+    },
+    {
+      "name": "Laem Mae Phim Beach",
+      "kind": "beach",
+      "day": 6
+    },
+    {
+      "name": "Chao Lao Beach",
+      "kind": "beach",
+      "day": 6
+    },
+    {
+      "name": "Rayong Botanical Garden",
+      "kind": "wetland_forest",
+      "day": 8
+    },
+    {
+      "name": "Yom Chinda Road / Rayong Old Town",
+      "kind": "historic_district",
+      "day": 8
     }
   ]
 }

@@ -1,131 +1,342 @@
 {
-  "route_name": "Eastern Thailand coast loop",
-  "direction": "east",
+  "route_name": "Eastern Thailand scenic coastal loop",
+  "direction": "circular-eastbound-and-coastal-return",
   "trip_start": "2027-01-01",
   "trip_end": "2027-01-09",
-  "status": "proposed",
-  "motorcycle_route_warning": "Coordinates are approximate planning pins, not road geometry. Verify motorcycle-legal routing for every leg; exclude Motorway 7 and prohibited elevated roads.",
+  "status": "proposed-road-geometry",
+  "motorcycle_route_warning": "OSRM map lines use OpenStreetMap driving/car profile; they show road geometry but do not certify motorcycle legality. Check restrictions; exclude Motorway 7 and prohibited elevated roads. Ferry legs are schematic.",
   "days": [
     {
       "date": "2027-01-01",
       "from": "Bangkok",
-      "to": "Pattaya",
+      "to": "Pattaya via Bang Saen",
       "stops": [
         "BKKBIKE Bang Chak",
+        "Bang Saen Beach",
+        "Khao Sam Muk Viewpoint",
         "Royal Cliff Grand Hotel Pattaya"
       ],
       "distance_km_estimate": [
         150,
-        160
+        170
       ],
-      "overnight": "Royal Cliff Grand Hotel Pattaya"
+      "overnight": "Royal Cliff Grand Hotel Pattaya",
+      "route_type": "road"
     },
     {
       "date": "2027-01-02",
       "from": "Pattaya",
       "to": "Koh Larn and Pattaya",
       "stops": [
+        "Amari Pattaya",
         "Bali Hai Pier",
-        "Koh Larn"
+        "Koh Larn / Tawaen Beach"
       ],
       "overnight": "Amari Pattaya",
-      "motorcycle": "Leave on mainland; do not take rental motorcycle to island without written permission."
+      "route_type": "ferry-and-local-island-transport",
+      "motorcycle": "Leave rental motorcycle on mainland; do not take it to Koh Larn without written permission."
     },
     {
       "date": "2027-01-03",
       "from": "Pattaya",
       "to": "Bang Saray",
       "stops": [
-        "Nong Nooch Tropical Garden"
+        "Amari Pattaya",
+        "Khao Chi Chan",
+        "Nong Nooch Tropical Garden",
+        "U Pattaya"
       ],
       "distance_km_estimate": [
-        30,
-        45
+        45,
+        65
       ],
-      "overnight": "U Pattaya"
+      "overnight": "U Pattaya",
+      "route_type": "road"
     },
     {
       "date": "2027-01-04",
       "from": "Bang Saray",
       "to": "Rayong",
       "stops": [
-        "Khao Chamao Waterfall"
+        "U Pattaya",
+        "Sattahip coast / Khao Laem Pu Chao area",
+        "Khao Chamao Waterfall",
+        "Rayong Marriott Resort & Spa"
       ],
       "distance_km_estimate": [
         150,
-        180
+        190
       ],
       "overnight": "Rayong Marriott Resort & Spa",
-      "notes": "Long day; verify park access, weather and daylight."
+      "route_type": "road",
+      "notes": "Long day; early departure and check park hours/daylight."
     },
     {
       "date": "2027-01-05",
       "from": "Rayong",
       "to": "Koh Samet",
       "stops": [
+        "Rayong Marriott Resort & Spa",
         "Tung Prong Thong",
         "Ban Phe Pier",
-        "Ao Prao"
+        "Koh Samet / Ao Prao"
       ],
       "distance_km_estimate": [
         50,
         90
       ],
       "overnight": "Le Vimarn Cottages & Spa",
-      "motorcycle": "Leave at pre-agreed secure mainland parking; island transfer separate."
+      "route_type": "road-plus-ferry",
+      "motorcycle": "Leave ADV 350 at pre-agreed secure mainland parking in Ban Phe; island transfer separate."
     },
     {
       "date": "2027-01-06",
-      "from": "Koh Samet",
-      "to": "Chanthaburi",
+      "from": "Koh Samet / Ban Phe",
+      "to": "Chanthaburi via coast",
       "stops": [
         "Ban Phe Pier",
-        "Chanthaboon Waterfront"
+        "Laem Mae Phim Beach",
+        "Chao Lao Beach",
+        "Chanthaboon Waterfront",
+        "Maneechan Resort"
       ],
       "distance_km_estimate": [
-        100,
-        120
+        145,
+        180
       ],
-      "overnight": "Maneechan Resort"
+      "overnight": "Maneechan Resort",
+      "route_type": "coastal-road"
     },
     {
       "date": "2027-01-07",
       "from": "Chanthaburi",
-      "to": "Chanthaburi coast",
+      "to": "Klaeng / Mae Phim",
       "stops": [
+        "Maneechan Resort",
         "Namtok Phlio Waterfall",
-        "Khung Kraben Bay Royal Development Study Center",
-        "Noen Nangphaya Viewpoint"
+        "Khung Kraben Bay",
+        "Noen Nangphaya Viewpoint",
+        "Mercure Rayong Lomtalay Villas & Resort"
       ],
       "distance_km_estimate": [
-        100,
-        150
+        120,
+        160
       ],
-      "overnight": "Peggy's Cove Resort"
+      "overnight": "Mercure Rayong Lomtalay Villas & Resort",
+      "route_type": "coastal-road-return",
+      "notes": "Early Phlio visit, then westbound coast road. Overnight moved to Mae Phim/Klaeng to split return."
     },
     {
       "date": "2027-01-08",
-      "from": "Chanthaburi",
+      "from": "Klaeng / Mae Phim",
       "to": "Bangkok",
       "stops": [
+        "Mercure Rayong Lomtalay Villas & Resort",
+        "Rayong Botanical Garden",
+        "Yom Chinda Road / Rayong Old Town",
         "Hotel Amber Sukhumvit 85"
       ],
       "distance_km_estimate": [
-        240,
-        270
+        200,
+        230
       ],
       "overnight": "Hotel Amber Sukhumvit 85",
-      "notes": "Longest return day; early departure and rest stops."
+      "route_type": "road-with-sightseeing",
+      "notes": "Bangkok overnight is mandatory for 9 Jan motorcycle return. Long day; depart early."
     },
     {
       "date": "2027-01-09",
       "from": "Bangkok",
       "to": "BKKBIKE Bang Chak",
       "stops": [
+        "Hotel Amber Sukhumvit 85",
         "Return Honda ADV 350"
       ],
-      "distance_km_estimate": null,
-      "return_deadline": "12:00"
+      "distance_km_estimate": [
+        5,
+        10
+      ],
+      "overnight": null,
+      "return_deadline": "12:00",
+      "route_type": "local-road"
+    }
+  ],
+  "map_routes": [
+    {
+      "day": 1,
+      "name": "Bangkok–Bang Saen–Pattaya",
+      "profile": "OSRM driving (car)",
+      "stop_coordinates_lat_lon": [
+        [
+          13.697,
+          100.604
+        ],
+        [
+          13.285,
+          100.91
+        ],
+        [
+          13.315,
+          100.91
+        ],
+        [
+          12.925,
+          100.858
+        ]
+      ]
+    },
+    {
+      "day": 3,
+      "name": "Pattaya–Khao Chi Chan–Nong Nooch–Bang Saray",
+      "profile": "OSRM driving (car)",
+      "stop_coordinates_lat_lon": [
+        [
+          12.949,
+          100.887
+        ],
+        [
+          12.765,
+          100.965
+        ],
+        [
+          12.765,
+          100.933
+        ],
+        [
+          12.768,
+          100.897
+        ]
+      ]
+    },
+    {
+      "day": 4,
+      "name": "Bang Saray–Sattahip–Khao Chamao–Rayong",
+      "profile": "OSRM driving (car)",
+      "stop_coordinates_lat_lon": [
+        [
+          12.768,
+          100.897
+        ],
+        [
+          12.66,
+          100.89
+        ],
+        [
+          12.982,
+          101.685
+        ],
+        [
+          12.547,
+          101.443
+        ]
+      ]
+    },
+    {
+      "day": 5,
+      "name": "Rayong–Tung Prong Thong–Ban Phe",
+      "profile": "OSRM driving (car)",
+      "stop_coordinates_lat_lon": [
+        [
+          12.547,
+          101.443
+        ],
+        [
+          12.711,
+          101.694
+        ],
+        [
+          12.626,
+          101.436
+        ]
+      ]
+    },
+    {
+      "day": 6,
+      "name": "Ban Phe–Mae Phim–Chao Lao–Chanthaburi",
+      "profile": "OSRM driving (car)",
+      "stop_coordinates_lat_lon": [
+        [
+          12.626,
+          101.436
+        ],
+        [
+          12.647,
+          101.622
+        ],
+        [
+          12.55,
+          101.97
+        ],
+        [
+          12.61,
+          102.107
+        ]
+      ]
+    },
+    {
+      "day": 7,
+      "name": "Chanthaburi–Phlio–Khung Kraben–Noen Nangphaya–Klaeng",
+      "profile": "OSRM driving (car)",
+      "stop_coordinates_lat_lon": [
+        [
+          12.61,
+          102.107
+        ],
+        [
+          12.523,
+          102.179
+        ],
+        [
+          12.581,
+          101.986
+        ],
+        [
+          12.55,
+          101.925
+        ],
+        [
+          12.6451,
+          101.63208
+        ]
+      ]
+    },
+    {
+      "day": 8,
+      "name": "Klaeng–Rayong Botanical Garden–Yom Chinda–Bangkok",
+      "profile": "OSRM driving (car)",
+      "stop_coordinates_lat_lon": [
+        [
+          12.6451,
+          101.63208
+        ],
+        [
+          12.64917,
+          101.54861
+        ],
+        [
+          12.67792,
+          101.28071
+        ],
+        [
+          13.699,
+          100.608
+        ]
+      ]
+    },
+    {
+      "day": 9,
+      "name": "Hotel Amber–BKKBIKE Bang Chak",
+      "profile": "OSRM driving (car)",
+      "stop_coordinates_lat_lon": [
+        [
+          13.699,
+          100.608
+        ],
+        [
+          13.697,
+          100.604
+        ]
+      ]
     }
   ]
 }
