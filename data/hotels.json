@@ -1,0 +1,76 @@
+{
+  "currency": "THB",
+  "travelers": 2,
+  "booking_status": "No hotel booking has been confirmed by the user in the available project context.",
+  "hotels": [
+    {
+      "date": "2027-01-01",
+      "name": "Royal Cliff Grand Hotel Pattaya",
+      "status": "proposed",
+      "price_thb": [
+        8700,
+        9400
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "name": "Amari Pattaya",
+      "status": "proposed",
+      "price_thb": [
+        4800,
+        6500
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "name": "U Pattaya",
+      "status": "proposed",
+      "price_thb": [
+        5400,
+        6500
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "name": "Rayong Marriott Resort & Spa",
+      "status": "proposed",
+      "price_thb": [
+        4000,
+        6500
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "name": "Le Vimarn Cottages & Spa",
+      "status": "proposed",
+      "price_from_thb": 9900
+    },
+    {
+      "date": "2027-01-06",
+      "name": "Maneechan Resort",
+      "status": "proposed",
+      "price_thb": [
+        2200,
+        2500
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "name": "Peggy's Cove Resort",
+      "status": "proposed",
+      "price_thb": [
+        1600,
+        2000
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "name": "Hotel Amber Sukhumvit 85",
+      "status": "proposed",
+      "price_thb": [
+        1700,
+        2600
+      ]
+    }
+  ]
+}
