@@ -1,10 +1,10 @@
 {
   "currency": "THB",
   "hotel_estimate": {
-    "min": 39400,
-    "max": 48200,
-    "status": "estimate",
-    "basis": "Updated after replacing Peggy's Cove with Mercure Rayong Lomtalay for 7 Jan; exact-date rates and taxes remain subject to recheck."
+    "min": 17900,
+    "max": 26100,
+    "status": "planning allowance",
+    "basis": "Mixed accommodation portfolio: budget guesthouse, simple hotel, selective resort splurges, Koh Samet wooden bungalow, Chanthaburi boutique hotel and Mae Phim pool bungalow; exact-date availability not confirmed."
   },
   "motorcycle_rental": {
     "amount": 8520,
@@ -21,16 +21,54 @@
     "excluded_from_trip_cost": true
   },
   "excluded_costs": [
-    "food",
-    "fuel",
-    "ferries",
-    "national park fees",
-    "parking",
-    "activities"
+    "international flights to/from Thailand (pending clarification)",
+    "refundable 5,000 THB deposit is excluded from expense total"
   ],
   "rub_exchange": {
     "rate": 2.43869,
     "checked_on": "2026-12-09",
     "status": "historical snapshot; refresh before quoting current conversion"
+  },
+  "trip_budget": {
+    "travelers": 2,
+    "target_eur": [
+      1500,
+      2000
+    ],
+    "planning_exchange_rate_thb_per_eur": 37.5,
+    "target_thb": [
+      56250,
+      75000
+    ],
+    "estimated_ground_total_thb": [
+      47420,
+      73120
+    ],
+    "international_flights_included": false,
+    "other_costs_thb": {
+      "motorcycle_rental": 8520,
+      "fuel": [
+        2500,
+        3500
+      ],
+      "ferries_and_parking": [
+        2500,
+        4000
+      ],
+      "food_and_drinks": [
+        9000,
+        14000
+      ],
+      "parks_and_activities": [
+        3000,
+        5000
+      ],
+      "contingency": [
+        4000,
+        6000
+      ]
+    },
+    "refundable_deposit_thb": 5000,
+    "notes": "EUR conversion is a planning assumption. Confirm whether international flights belong inside this cap."
   }
 }
