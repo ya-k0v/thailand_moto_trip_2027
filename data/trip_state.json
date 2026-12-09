@@ -272,8 +272,8 @@
       75000
     ],
     "estimated_ground_total_thb": [
-      48420,
-      69120
+      47440,
+      67580
     ],
     "hotel_estimate_min_thb": 17900,
     "hotel_estimate_max_thb": 26100,
@@ -281,8 +281,8 @@
     "refundable_deposit_thb": 5000,
     "estimated_other_costs_thb": {
       "fuel": [
-        2500,
-        3500
+        1540,
+        1960
       ],
       "ferries_and_parking": [
         2500,
@@ -316,7 +316,9 @@
     "The return is split: 7 Jan Chanthaburi coast to Mae Phim/Klaeng, 8 Jan via Rayong Botanical Garden and Yom Chinda to Bangkok.",
     "Map road geometry uses OSRM car profile and does not certify motorcycle access; verify restrictions before riding.",
     "User's total trip budget: EUR 1,500–2,000 for two; accommodation must mix simple stays, bungalows and selective luxury rather than luxury every night.",
-    "International airfare is not yet included in the ground-budget calculation; confirm whether it must fit inside the EUR 1,500–2,000 cap."
+    "International airfare is not yet included in the ground-budget calculation; confirm whether it must fit inside the EUR 1,500–2,000 cap.",
+    "Day 2 is a mixed-mode day: mainland scooter ride to Bali Hai Pier, passenger ferry to Koh Larn, then walking or local songthaew; the rental ADV 350 remains on the mainland.",
+    "Fuel plan: 875–1,115 km estimated total, 40–52 L at conservative 4.0 L/100 km plus 15% contingency; Honda manual requires RON 95+ and allows ethanol up to 10%, so confirm E10 with rental provider and do not assume E20 is suitable."
   ],
   "lodging_strategy": {
     "goal": "Maximum contrast across 8 nights, not luxury every night.",
