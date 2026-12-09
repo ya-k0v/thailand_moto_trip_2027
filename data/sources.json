@@ -85,6 +85,42 @@
       "url": "https://www.thailandaddict.com/en/top10-hotels-rayong",
       "checked_on": "2026-12-09",
       "note": "Comparison gives approximate from-rates including Marriott and Tubtim Resort; not exact-date quotations."
+    },
+    {
+      "topic": "Thailand retail Gasohol 95 price, 9 Dec 2026",
+      "url": "https://www2.eppo.go.th/",
+      "checked_on": "2026-12-09",
+      "note": "EPPO reports Gasohol 95 at 38.19 THB/L in Bangkok and vicinity on 9 Dec 2026; local tax excluded. Use only as a planning reference, not a Jan 2027 provincial quote."
+    },
+    {
+      "topic": "Honda ADV350 fuel specification and tank capacity",
+      "url": "https://2rom-prd-data.hondamotopub.com/om/HMEE/ADV350A/2025/ADV350A_32K2LA10_eng_WEB.pdf",
+      "checked_on": "2026-12-09",
+      "note": "Honda owner's manual: unleaded petrol RON 95 or higher, ethanol up to 10% by volume, 11.7 L tank."
+    },
+    {
+      "topic": "PTT Station Bang Sare coordinates and station location",
+      "url": "https://xn--82cd6a7cxdvb8g1a.com/station.php?id=ptt-station-subsompit-petroleum-2023",
+      "checked_on": "2026-12-09",
+      "note": "Station address 133/1 Moo 8 Sukhumvit Road, Bang Sare; coordinates 12.75918,100.90320. Business listing 4.1/5 from 480 reviews."
+    },
+    {
+      "topic": "PTT Station Khao Din–Klaeng coordinates",
+      "url": "https://www.minibusticket.com/en/bus-stop/rayong/5872",
+      "checked_on": "2026-12-09",
+      "note": "Coordinates 12.7769734,101.7099203 for PTT Station Khao Din-Klaeng; business listing 4.2/5 from 382 reviews."
+    },
+    {
+      "topic": "Bangchak Noen Phra coordinates",
+      "url": "https://mapcarta.com/W736349311",
+      "checked_on": "2026-12-09",
+      "note": "OpenStreetMap-based map listing gives coordinates 12.68262,101.25449; included as an optional fuel marker, rating not verified."
+    },
+    {
+      "topic": "PTT Jomtien station coordinates",
+      "url": "https://mapcarta.com/W721770326",
+      "checked_on": "2026-12-09",
+      "note": "OpenStreetMap-based listing gives coordinates 12.9436,100.90365; local business listing 4.2/5 from 756 reviews."
     }
   ]
 }
