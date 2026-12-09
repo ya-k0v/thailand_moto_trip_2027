@@ -41,15 +41,15 @@
       75000
     ],
     "estimated_ground_total_thb": [
-      48420,
-      69120
+      47440,
+      67580
     ],
     "international_flights_included": false,
     "other_costs_thb": {
       "motorcycle_rental": 8520,
       "fuel": [
-        2500,
-        3500
+        1540,
+        1960
       ],
       "ferries_and_parking": [
         2500,
@@ -73,6 +73,6 @@
       ]
     },
     "refundable_deposit_thb": 5000,
-    "notes": "Includes a planning allowance for local SIM and travel insurance. EUR conversion is a planning assumption. Confirm whether international flights belong inside this cap."
+    "notes": "Includes a planning allowance for local SIM and travel insurance. EUR conversion is a planning assumption. Confirm whether international flights belong inside this cap. Fuel estimate revised to 40–52 L for 875–1,115 km at 4.0 L/100 km plus 15% contingency; Gasohol 95 Bangkok reference 38.19 THB/L on 2026-12-09, local tax excluded."
   }
 }
