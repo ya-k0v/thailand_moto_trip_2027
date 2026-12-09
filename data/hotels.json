@@ -1,78 +1,103 @@
 {
   "currency": "THB",
   "travelers": 2,
-  "booking_status": "No hotel booking has been confirmed by the user in the available project context.",
+  "booking_status": "All 8 accommodation options are proposed; none booked or availability-confirmed.",
   "hotels": [
     {
       "date": "2027-01-01",
-      "name": "Royal Cliff Grand Hotel Pattaya",
+      "name": "Pattaya budget guesthouse / local hotel (shortlist area)",
       "status": "proposed",
+      "style": "budget_guesthouse",
       "price_thb": [
-        8700,
-        9400
-      ]
+        1500,
+        2200
+      ],
+      "location": "Pattaya",
+      "note": "Planning allowance for a private double room; exact property and 1 Jan holiday rate not checked."
     },
     {
       "date": "2027-01-02",
-      "name": "Amari Pattaya",
+      "name": "B2 Jomtien Pattaya Boutique & Budget Hotel",
       "status": "proposed",
+      "style": "simple_modern_hotel",
       "price_thb": [
-        4800,
-        6500
-      ]
+        1500,
+        2300
+      ],
+      "location": "Jomtien / Pattaya",
+      "note": "Planning allowance; exact-date rate and availability not checked."
     },
     {
       "date": "2027-01-03",
       "name": "U Pattaya",
       "status": "proposed",
+      "style": "luxury_boutique_resort",
       "price_thb": [
         5400,
         6500
-      ]
+      ],
+      "location": "Bang Saray",
+      "note": "Existing planning estimate; main luxury/design-resort night, exact rate unconfirmed."
     },
     {
       "date": "2027-01-04",
       "name": "Rayong Marriott Resort & Spa",
       "status": "proposed",
+      "style": "upscale_beach_resort",
       "price_thb": [
-        4000,
-        6500
-      ]
+        3500,
+        5000
+      ],
+      "location": "Wang Kaew / Klaeng, Rayong",
+      "note": "Planning allowance anchored to published approximate from-rate around THB 3,500; exact 4 Jan price unconfirmed."
     },
     {
       "date": "2027-01-05",
-      "name": "Le Vimarn Cottages & Spa",
+      "name": "Samed Tubtim Resort",
       "status": "proposed",
-      "price_from_thb": 9900
+      "style": "wooden_beach_bungalow",
+      "price_thb": [
+        1800,
+        3000
+      ],
+      "location": "Ao Tubtim, Koh Samet",
+      "note": "Standard bungalow/room planning allowance; published guide starts around THB 1,800; room category and 5 Jan availability unconfirmed."
     },
     {
       "date": "2027-01-06",
-      "name": "Maneechan Resort",
+      "name": "Rangsiya Boutique Hotel",
       "status": "proposed",
+      "style": "small_boutique_hotel",
       "price_thb": [
-        2200,
-        2500
-      ]
+        1300,
+        2000
+      ],
+      "location": "Chanthaburi old town",
+      "note": "Planning allowance; exact-date rate and breakfast inclusion to check."
     },
     {
       "date": "2027-01-07",
-      "name": "Mercure Rayong Lomtalay Villas & Resort",
+      "name": "Bengees Pool Bungalows",
       "status": "proposed",
+      "style": "private_pool_bungalow",
       "price_thb": [
-        2700,
-        4200
+        1200,
+        2500
       ],
-      "parking": "Accor lists private parking with controlled access, CCTV, lighting and patrols.",
-      "note": "Expedia search surfaced a Jan 7–8 2027 listing at about USD 85 nightly / USD 91 total incl. taxes; this is not a booking confirmation and the final THB rate must be rechecked."
+      "location": "Kram / Klaeng, Rayong",
+      "note": "Property information indicates entry-level prices from around THB 1,200; exact room, rate and availability unconfirmed."
     },
     {
       "date": "2027-01-08",
       "name": "Hotel Amber Sukhumvit 85",
       "status": "proposed",
+      "style": "practical_city_hotel",
       "price_thb": [
         1700,
         2600
-      ]
+      ],
+      "location": "Bangkok, Bang Chak",
+      "note": "Existing planning allowance for a practical last night near the motorcycle return point; exact rate unconfirmed."
     }
   ]
 }
