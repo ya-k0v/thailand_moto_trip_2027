@@ -13,7 +13,7 @@
         2200
       ],
       "location": "Pattaya",
-      "note": "Planning allowance for a private double room; exact property and 1 Jan holiday rate not checked."
+      "note": "No exact property selected yet. 1 Jan is a New Year holiday date; compare live review quality, noise, air conditioning and secure parking before choosing. Price is a search cap, not a quote."
     },
     {
       "date": "2027-01-02",
@@ -25,7 +25,14 @@
         2300
       ],
       "location": "Jomtien / Pattaya",
-      "note": "Planning allowance; exact-date rate and availability not checked."
+      "note": "Planning allowance only; Booking.com currently shows 7.9/10 from 8,276 external aggregated reviews, not first-party Booking.com reviews. Budget compromise; compare with U Jomtien if its exact-date price is acceptable.",
+      "review_summary": {
+        "rating": 7.9,
+        "rating_scale": 10,
+        "reviews": 8276,
+        "platform": "Booking.com external aggregated reviews",
+        "note": "External aggregated score, not Booking.com first-party reviews; budget option, weaker quality signal."
+      }
     },
     {
       "date": "2027-01-03",
@@ -37,7 +44,14 @@
         6500
       ],
       "location": "Bang Saray",
-      "note": "Existing planning estimate; main luxury/design-resort night, exact rate unconfirmed."
+      "note": "Planning allowance only; Booking.com 8.9/10 from 578 reviews; free parking, pool and beachfront location. Check exact 3 Jan tariff.",
+      "review_summary": {
+        "rating": 8.9,
+        "rating_scale": 10,
+        "reviews": 578,
+        "platform": "Booking.com",
+        "note": "Cleanliness 9.1, comfort 9.1, value 8.5; free on-site parking."
+      }
     },
     {
       "date": "2027-01-04",
@@ -49,7 +63,14 @@
         5000
       ],
       "location": "Wang Kaew / Klaeng, Rayong",
-      "note": "Planning allowance anchored to published approximate from-rate around THB 3,500; exact 4 Jan price unconfirmed."
+      "note": "Planning allowance only; Booking.com 8.4/10 from 595 reviews; 3 pools and free parking; value-for-money score 8.2. Check exact 4 Jan tariff.",
+      "review_summary": {
+        "rating": 8.4,
+        "rating_scale": 10,
+        "reviews": 595,
+        "platform": "Booking.com",
+        "note": "Facilities 8.7, cleanliness 8.9, value 8.2; free parking and 3 pools."
+      }
     },
     {
       "date": "2027-01-05",
@@ -61,7 +82,14 @@
         3000
       ],
       "location": "Ao Tubtim, Koh Samet",
-      "note": "Standard bungalow/room planning allowance; published guide starts around THB 1,800; room category and 5 Jan availability unconfirmed."
+      "note": "Planning allowance only; Booking.com 8.4/10 from 1,041 reviews; location 9.4 and value 8.3. Confirm air-conditioned bungalow category and exact 5 Jan availability.",
+      "review_summary": {
+        "rating": 8.4,
+        "rating_scale": 10,
+        "reviews": 1041,
+        "platform": "Booking.com",
+        "note": "Location 9.4, value 8.3; private Thai-style wooden bungalows on Tubtim Beach."
+      }
     },
     {
       "date": "2027-01-06",
@@ -73,7 +101,14 @@
         2000
       ],
       "location": "Chanthaburi old town",
-      "note": "Planning allowance; exact-date rate and breakfast inclusion to check."
+      "note": "Planning allowance only; external aggregated review score 9.1/10 from 1,575 reviews. Confirm parking, breakfast and exact 6 Jan rate.",
+      "review_summary": {
+        "rating": 9.1,
+        "rating_scale": 10,
+        "reviews": 1575,
+        "platform": "Booking.com external aggregated reviews",
+        "note": "External aggregated score, not first-party Booking.com reviews."
+      }
     },
     {
       "date": "2027-01-07",
@@ -85,7 +120,14 @@
         2500
       ],
       "location": "Kram / Klaeng, Rayong",
-      "note": "Property information indicates entry-level prices from around THB 1,200; exact room, rate and availability unconfirmed."
+      "note": "Planning allowance only; Google Hotels 4.9/5 from 99 reviews; pool, air conditioning and free parking listed. Small review sample; confirm room photos and exact 7 Jan rate.",
+      "review_summary": {
+        "rating": 4.9,
+        "rating_scale": 5,
+        "reviews": 99,
+        "platform": "Google Hotels",
+        "note": "Air conditioning, pool, free parking; relatively small review sample."
+      }
     },
     {
       "date": "2027-01-08",
@@ -97,7 +139,14 @@
         2600
       ],
       "location": "Bangkok, Bang Chak",
-      "note": "Existing planning allowance for a practical last night near the motorcycle return point; exact rate unconfirmed."
+      "note": "Planning allowance only; Booking.com 8.7/10 from 1,470 reviews; cleanliness 9.1 and value 8.9. Good logistical choice for 8 Jan.",
+      "review_summary": {
+        "rating": 8.7,
+        "rating_scale": 10,
+        "reviews": 1470,
+        "platform": "Booking.com",
+        "note": "Cleanliness 9.1, value 8.9; convenient for On Nut/Bang Chak."
+      }
     }
   ]
 }
