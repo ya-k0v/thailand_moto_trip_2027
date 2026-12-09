@@ -41,8 +41,8 @@
       75000
     ],
     "estimated_ground_total_thb": [
-      47420,
-      73120
+      48420,
+      69120
     ],
     "international_flights_included": false,
     "other_costs_thb": {
@@ -66,9 +66,13 @@
       "contingency": [
         4000,
         6000
+      ],
+      "sim_and_travel_insurance": [
+        1000,
+        2000
       ]
     },
     "refundable_deposit_thb": 5000,
-    "notes": "EUR conversion is a planning assumption. Confirm whether international flights belong inside this cap."
+    "notes": "Includes a planning allowance for local SIM and travel insurance. EUR conversion is a planning assumption. Confirm whether international flights belong inside this cap."
   }
 }
