@@ -25,9 +25,9 @@
     "refundable 5,000 THB deposit is excluded from expense total"
   ],
   "rub_exchange": {
-    "rate": 2.43869,
+    "rate": 2.4419,
     "checked_on": "2026-12-09",
-    "status": "historical snapshot; refresh before quoting current conversion"
+    "status": "mid-market snapshot; exchange spreads apply"
   },
   "trip_budget": {
     "travelers": 2,
@@ -35,13 +35,13 @@
       1500,
       2000
     ],
-    "planning_exchange_rate_thb_per_eur": 37.5,
+    "planning_exchange_rate_thb_per_eur": 36.885,
     "target_thb": [
       56250,
       75000
     ],
     "estimated_ground_total_thb": [
-      47440,
+      47460,
       67580
     ],
     "international_flights_included": false,
@@ -73,6 +73,11 @@
       ]
     },
     "refundable_deposit_thb": 5000,
-    "notes": "Includes a planning allowance for local SIM and travel insurance. EUR conversion is a planning assumption. Confirm whether international flights belong inside this cap. Fuel estimate revised to 40–52 L for 875–1,115 km at 4.0 L/100 km plus 15% contingency; Gasohol 95 Bangkok reference 38.19 THB/L on 2026-12-09, local tax excluded."
+    "notes": "Planning ground budget for two adults, excluding international flights and refundable 5,000 THB deposit. FX conversion uses indicative mid-market rates on 2026-12-09; rates and actual hotel prices can change."
+  },
+  "currency_reference": {
+    "checked_on": "2026-12-09",
+    "thb_per_eur": 36.885,
+    "rub_per_thb": 2.4419
   }
 }
