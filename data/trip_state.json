@@ -70,82 +70,90 @@
     {
       "date": "2027-01-01",
       "night": 1,
-      "name": "Royal Cliff Grand Hotel Pattaya",
+      "name": "Pattaya budget guesthouse / local hotel (shortlist area)",
       "location": "Pattaya",
+      "style": "budget_guesthouse",
       "status": "proposed",
-      "price_min_thb": 8700,
-      "price_max_thb": 9400,
-      "price_basis": "estimate per room per night for two"
+      "price_min_thb": 1500,
+      "price_max_thb": 2200,
+      "price_basis": "Planning allowance for a private double room; exact property and 1 Jan holiday rate not checked."
     },
     {
       "date": "2027-01-02",
       "night": 2,
-      "name": "Amari Pattaya",
-      "location": "Pattaya",
+      "name": "B2 Jomtien Pattaya Boutique & Budget Hotel",
+      "location": "Jomtien / Pattaya",
+      "style": "simple_modern_hotel",
       "status": "proposed",
-      "price_min_thb": 4800,
-      "price_max_thb": 6500,
-      "price_basis": "estimate per room per night for two"
+      "price_min_thb": 1500,
+      "price_max_thb": 2300,
+      "price_basis": "Planning allowance; exact-date rate and availability not checked."
     },
     {
       "date": "2027-01-03",
       "night": 3,
       "name": "U Pattaya",
       "location": "Bang Saray",
+      "style": "luxury_boutique_resort",
       "status": "proposed",
       "price_min_thb": 5400,
       "price_max_thb": 6500,
-      "price_basis": "estimate per room per night for two"
+      "price_basis": "Existing planning estimate; main luxury/design-resort night, exact rate unconfirmed."
     },
     {
       "date": "2027-01-04",
       "night": 4,
       "name": "Rayong Marriott Resort & Spa",
-      "location": "Rayong",
+      "location": "Wang Kaew / Klaeng, Rayong",
+      "style": "upscale_beach_resort",
       "status": "proposed",
-      "price_min_thb": 4000,
-      "price_max_thb": 6500,
-      "price_basis": "rough estimate; exact date availability not confirmed"
+      "price_min_thb": 3500,
+      "price_max_thb": 5000,
+      "price_basis": "Planning allowance anchored to published approximate from-rate around THB 3,500; exact 4 Jan price unconfirmed."
     },
     {
       "date": "2027-01-05",
       "night": 5,
-      "name": "Le Vimarn Cottages & Spa",
-      "location": "Ao Prao, Koh Samet",
+      "name": "Samed Tubtim Resort",
+      "location": "Ao Tubtim, Koh Samet",
+      "style": "wooden_beach_bungalow",
       "status": "proposed",
-      "price_min_thb": 9900,
-      "price_max_thb": null,
-      "price_basis": "published promotion from price; exact availability and inclusions to reconfirm"
+      "price_min_thb": 1800,
+      "price_max_thb": 3000,
+      "price_basis": "Standard bungalow/room planning allowance; published guide starts around THB 1,800; room category and 5 Jan availability unconfirmed."
     },
     {
       "date": "2027-01-06",
       "night": 6,
-      "name": "Maneechan Resort",
-      "location": "Chanthaburi",
+      "name": "Rangsiya Boutique Hotel",
+      "location": "Chanthaburi old town",
+      "style": "small_boutique_hotel",
       "status": "proposed",
-      "price_min_thb": 2200,
-      "price_max_thb": 2500,
-      "price_basis": "estimate per room per night for two"
+      "price_min_thb": 1300,
+      "price_max_thb": 2000,
+      "price_basis": "Planning allowance; exact-date rate and breakfast inclusion to check."
     },
     {
       "date": "2027-01-07",
       "night": 7,
-      "name": "Mercure Rayong Lomtalay Villas & Resort",
-      "location": "Mae Phim / Klaeng, Rayong",
+      "name": "Bengees Pool Bungalows",
+      "location": "Kram / Klaeng, Rayong",
+      "style": "private_pool_bungalow",
       "status": "proposed",
-      "price_min_thb": 2700,
-      "price_max_thb": 4200,
-      "price_basis": "Planning estimate; Expedia surfaced a 7–8 Jan 2027 listing around USD 85 incl. taxes; recheck final THB rate and availability."
+      "price_min_thb": 1200,
+      "price_max_thb": 2500,
+      "price_basis": "Property information indicates entry-level prices from around THB 1,200; exact room, rate and availability unconfirmed."
     },
     {
       "date": "2027-01-08",
       "night": 8,
       "name": "Hotel Amber Sukhumvit 85",
-      "location": "Bangkok",
+      "location": "Bangkok, Bang Chak",
+      "style": "practical_city_hotel",
       "status": "proposed",
       "price_min_thb": 1700,
       "price_max_thb": 2600,
-      "price_basis": "estimate per room per night for two"
+      "price_basis": "Existing planning allowance for a practical last night near the motorcycle return point; exact rate unconfirmed."
     }
   ],
   "places": [
@@ -254,28 +262,74 @@
   ],
   "budget": {
     "currency": "THB",
-    "hotel_estimate_min_thb": 39400,
-    "hotel_estimate_max_thb": 48200,
+    "target_total_eur": [
+      1500,
+      2000
+    ],
+    "planning_exchange_rate_thb_per_eur": 37.5,
+    "target_total_thb": [
+      56250,
+      75000
+    ],
+    "estimated_ground_total_thb": [
+      47420,
+      73120
+    ],
+    "hotel_estimate_min_thb": 17900,
+    "hotel_estimate_max_thb": 26100,
     "rental_total_thb": 8520,
     "refundable_deposit_thb": 5000,
-    "exchange_rate_rub_per_thb": 2.43869,
-    "exchange_rate_checked": "2026-12-09",
-    "exchange_rate_status": "historical snapshot; refresh before use",
+    "estimated_other_costs_thb": {
+      "fuel": [
+        2500,
+        3500
+      ],
+      "ferries_and_parking": [
+        2500,
+        4000
+      ],
+      "food_and_drinks": [
+        9000,
+        14000
+      ],
+      "parks_and_activities": [
+        3000,
+        5000
+      ],
+      "contingency": [
+        4000,
+        6000
+      ]
+    },
     "exclusions": [
-      "food",
-      "fuel",
-      "ferries",
-      "park fees",
-      "parking",
-      "activities"
+      "international flights to/from Thailand until user confirms they are inside the €1,500–2,000 cap"
     ]
   },
   "critical_notes": [
-    "All 8 hotels are proposed, not confirmed bookings.",
     "Motorcycle must not be routed onto Motorway 7 or roads prohibited to motorcycles.",
     "Island transfers are separate from road mileage.",
     "Road distances shown in the existing HTML are rough estimates, not verified motorcycle routing.",
     "The return is split: 7 Jan Chanthaburi coast to Mae Phim/Klaeng, 8 Jan via Rayong Botanical Garden and Yom Chinda to Bangkok.",
-    "Map road geometry uses OSRM car profile and does not certify motorcycle access; verify restrictions before riding."
-  ]
+    "Map road geometry uses OSRM car profile and does not certify motorcycle access; verify restrictions before riding.",
+    "User's total trip budget: EUR 1,500–2,000 for two; accommodation must mix simple stays, bungalows and selective luxury rather than luxury every night.",
+    "International airfare is not yet included in the ground-budget calculation; confirm whether it must fit inside the EUR 1,500–2,000 cap."
+  ],
+  "lodging_strategy": {
+    "goal": "Maximum contrast across 8 nights, not luxury every night.",
+    "styles": [
+      "budget guesthouse",
+      "simple modern hotel",
+      "main luxury boutique-resort night",
+      "upscale beach resort",
+      "wooden beach bungalow",
+      "small design/boutique hotel",
+      "private bungalow with pool",
+      "practical Bangkok city hotel"
+    ],
+    "hotel_budget_thb": [
+      17900,
+      26100
+    ],
+    "booking_rule": "All stays are proposed only. Before booking, compare exact 2027 dates, taxes, cancellation, parking for Honda ADV 350, and review quality."
+  }
 }
