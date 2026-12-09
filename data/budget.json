@@ -1,7 +1,7 @@
 {
   "currency": "THB",
   "hotel_estimate": {
-    "min": 39100,
+    "min": 39400,
     "max": 48200,
     "status": "estimate",
     "basis": "Updated after replacing Peggy's Cove with Mercure Rayong Lomtalay for 7 Jan; exact-date rates and taxes remain subject to recheck."

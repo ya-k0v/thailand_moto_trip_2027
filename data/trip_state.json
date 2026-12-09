@@ -254,7 +254,7 @@
   ],
   "budget": {
     "currency": "THB",
-    "hotel_estimate_min_thb": 39100,
+    "hotel_estimate_min_thb": 39400,
     "hotel_estimate_max_thb": 48200,
     "rental_total_thb": 8520,
     "refundable_deposit_thb": 5000,
