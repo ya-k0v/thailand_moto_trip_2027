@@ -1,0 +1,131 @@
+{
+  "route_name": "Eastern Thailand coast loop",
+  "direction": "east",
+  "trip_start": "2027-01-01",
+  "trip_end": "2027-01-09",
+  "status": "proposed",
+  "motorcycle_route_warning": "Coordinates are approximate planning pins, not road geometry. Verify motorcycle-legal routing for every leg; exclude Motorway 7 and prohibited elevated roads.",
+  "days": [
+    {
+      "date": "2027-01-01",
+      "from": "Bangkok",
+      "to": "Pattaya",
+      "stops": [
+        "BKKBIKE Bang Chak",
+        "Royal Cliff Grand Hotel Pattaya"
+      ],
+      "distance_km_estimate": [
+        150,
+        160
+      ],
+      "overnight": "Royal Cliff Grand Hotel Pattaya"
+    },
+    {
+      "date": "2027-01-02",
+      "from": "Pattaya",
+      "to": "Koh Larn and Pattaya",
+      "stops": [
+        "Bali Hai Pier",
+        "Koh Larn"
+      ],
+      "overnight": "Amari Pattaya",
+      "motorcycle": "Leave on mainland; do not take rental motorcycle to island without written permission."
+    },
+    {
+      "date": "2027-01-03",
+      "from": "Pattaya",
+      "to": "Bang Saray",
+      "stops": [
+        "Nong Nooch Tropical Garden"
+      ],
+      "distance_km_estimate": [
+        30,
+        45
+      ],
+      "overnight": "U Pattaya"
+    },
+    {
+      "date": "2027-01-04",
+      "from": "Bang Saray",
+      "to": "Rayong",
+      "stops": [
+        "Khao Chamao Waterfall"
+      ],
+      "distance_km_estimate": [
+        150,
+        180
+      ],
+      "overnight": "Rayong Marriott Resort & Spa",
+      "notes": "Long day; verify park access, weather and daylight."
+    },
+    {
+      "date": "2027-01-05",
+      "from": "Rayong",
+      "to": "Koh Samet",
+      "stops": [
+        "Tung Prong Thong",
+        "Ban Phe Pier",
+        "Ao Prao"
+      ],
+      "distance_km_estimate": [
+        50,
+        90
+      ],
+      "overnight": "Le Vimarn Cottages & Spa",
+      "motorcycle": "Leave at pre-agreed secure mainland parking; island transfer separate."
+    },
+    {
+      "date": "2027-01-06",
+      "from": "Koh Samet",
+      "to": "Chanthaburi",
+      "stops": [
+        "Ban Phe Pier",
+        "Chanthaboon Waterfront"
+      ],
+      "distance_km_estimate": [
+        100,
+        120
+      ],
+      "overnight": "Maneechan Resort"
+    },
+    {
+      "date": "2027-01-07",
+      "from": "Chanthaburi",
+      "to": "Chanthaburi coast",
+      "stops": [
+        "Namtok Phlio Waterfall",
+        "Khung Kraben Bay Royal Development Study Center",
+        "Noen Nangphaya Viewpoint"
+      ],
+      "distance_km_estimate": [
+        100,
+        150
+      ],
+      "overnight": "Peggy's Cove Resort"
+    },
+    {
+      "date": "2027-01-08",
+      "from": "Chanthaburi",
+      "to": "Bangkok",
+      "stops": [
+        "Hotel Amber Sukhumvit 85"
+      ],
+      "distance_km_estimate": [
+        240,
+        270
+      ],
+      "overnight": "Hotel Amber Sukhumvit 85",
+      "notes": "Longest return day; early departure and rest stops."
+    },
+    {
+      "date": "2027-01-09",
+      "from": "Bangkok",
+      "to": "BKKBIKE Bang Chak",
+      "stops": [
+        "Return Honda ADV 350"
+      ],
+      "distance_km_estimate": null,
+      "return_deadline": "12:00"
+    }
+  ]
+}
