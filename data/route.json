@@ -33,8 +33,44 @@
         "Koh Larn / Tawaen Beach"
       ],
       "overnight": "Amari Pattaya",
-      "route_type": "ferry-and-local-island-transport",
-      "motorcycle": "Leave rental motorcycle on mainland; do not take it to Koh Larn without written permission."
+      "route_type": "motorcycle-to-pier-plus-ferry-and-island-local-transport",
+      "motorcycle": "Leave rental motorcycle on mainland; do not take it to Koh Larn without written permission.",
+      "distance_km_estimate": [
+        10,
+        20
+      ],
+      "transport_segments": [
+        {
+          "mode": "rental_motorcycle",
+          "from": "Pattaya/Jomtien hotel",
+          "to": "Bali Hai Pier",
+          "note": "Ride on mainland; leave ADV 350 at verified secure parking."
+        },
+        {
+          "mode": "passenger_ferry",
+          "from": "Bali Hai Pier",
+          "to": "Na Baan Pier, Koh Larn",
+          "note": "Passenger ferry; rental motorcycle stays on mainland."
+        },
+        {
+          "mode": "walking_or_songthaew",
+          "from": "Na Baan Pier",
+          "to": "Tawaen/Tien Beach",
+          "note": "Local transport or walking; route line is schematic."
+        },
+        {
+          "mode": "passenger_ferry",
+          "from": "Na Baan Pier",
+          "to": "Bali Hai Pier",
+          "note": "Return ferry."
+        },
+        {
+          "mode": "rental_motorcycle",
+          "from": "Bali Hai Pier",
+          "to": "Pattaya/Jomtien hotel",
+          "note": "Return to hotel on mainland."
+        }
+      ]
     },
     {
       "date": "2027-01-03",
@@ -182,6 +218,21 @@
         [
           12.925,
           100.858
+        ]
+      ]
+    },
+    {
+      "day": 2,
+      "name": "Pattaya hotel–Bali Hai Pier (mainland scooter leg)",
+      "profile": "OSRM driving (car geometry; local motorcycle access to verify)",
+      "stop_coordinates_lat_lon": [
+        [
+          12.925,
+          100.858
+        ],
+        [
+          12.928,
+          100.871
         ]
       ]
     },
@@ -337,6 +388,112 @@
           100.604
         ]
       ]
+    },
+    {
+      "day": 2,
+      "name": "Koh Larn ferry and local island transport",
+      "segments": [
+        {
+          "mode": "passenger_ferry",
+          "from": "Bali Hai Pier",
+          "to": "Na Baan Pier",
+          "coordinates_lat_lon": [
+            [
+              12.928,
+              100.871
+            ],
+            [
+              12.923,
+              100.782
+            ]
+          ],
+          "style": "blue dashed"
+        },
+        {
+          "mode": "walking_or_songthaew",
+          "from": "Na Baan Pier",
+          "to": "Tawaen Beach",
+          "coordinates_lat_lon": [
+            [
+              12.923,
+              100.782
+            ],
+            [
+              12.924,
+              100.785
+            ]
+          ],
+          "style": "purple dotted"
+        }
+      ]
     }
-  ]
+  ],
+  "fuel_plan": {
+    "motorcycle": "Honda ADV 350",
+    "tank_capacity_l": 11.7,
+    "fuel_spec": "Unleaded petrol RON 95 or higher; ethanol up to 10% (E10) per Honda owner's manual. Confirm exact rental bike label/manual; do not assume E20 is allowed.",
+    "planning_distance_km": [
+      875,
+      1115
+    ],
+    "planning_consumption_l_per_100km": 4,
+    "contingency_percent": 15,
+    "estimated_fuel_l": [
+      40,
+      52
+    ],
+    "price_reference": {
+      "fuel": "Gasohol 95",
+      "thb_per_l": 38.19,
+      "checked_on": "2026-12-09",
+      "scope": "Bangkok & vicinity; local tax excluded; not a guaranteed January provincial price."
+    },
+    "estimated_fuel_cost_thb": [
+      1540,
+      1960
+    ],
+    "stations": [
+      {
+        "name": "PTT Station Jomtien",
+        "coordinates_lat_lon": [
+          12.9436,
+          100.90365
+        ],
+        "rating": "4.2/5",
+        "reviews": 756,
+        "role": "optional top-up near Pattaya"
+      },
+      {
+        "name": "PTT Station Bang Sare",
+        "coordinates_lat_lon": [
+          12.75918,
+          100.9032
+        ],
+        "rating": "4.1/5",
+        "reviews": 480,
+        "role": "before Day 4 long ride"
+      },
+      {
+        "name": "PTT Station Khao Din–Klaeng",
+        "coordinates_lat_lon": [
+          12.7851,
+          101.6859
+        ],
+        "rating": "4.2/5",
+        "reviews": 382,
+        "role": "backup / large station on Sukhumvit Road"
+      },
+      {
+        "name": "Bangchak Station Noen Phra, Rayong",
+        "coordinates_lat_lon": [
+          12.68262,
+          101.25449
+        ],
+        "rating": "not independently verified",
+        "reviews": null,
+        "role": "optional top-up before final Bangkok leg"
+      }
+    ],
+    "note": "Station pins are planning references, not mandatory stops; use live navigation and refuel when tank is near half. Confirm station operating status and Gasohol 95 availability."
+  }
 }
