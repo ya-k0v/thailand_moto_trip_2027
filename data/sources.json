@@ -163,6 +163,24 @@
       "url": "https://www.booking.com/hotel/th/at-mind-executive-suites.html",
       "checked_on": "2026-12-09",
       "note": "Booking.com shows 8.7/10 from 1,470 reviews; cleanliness 9.1, value 8.9."
+    },
+    {
+      "topic": "Na Baan Pier coordinates",
+      "url": "https://thailandnavigator.com/places/na-baan-pier-ko-lan",
+      "checked_on": "2026-12-09",
+      "note": "Mapped pier coordinates 12.9224635,100.7901561; passenger ferry arrival point."
+    },
+    {
+      "topic": "Tawaen Beach coordinates",
+      "url": "https://mapcarta.com/W106843845",
+      "checked_on": "2026-12-09",
+      "note": "OpenStreetMap-based coordinates 12.9254,100.77809."
+    },
+    {
+      "topic": "Tien Beach coordinates and local access",
+      "url": "https://thailandnavigator.com/places/tien-beach-ko-lan",
+      "checked_on": "2026-12-09",
+      "note": "Mapped coordinates 12.91905,100.76974; island road access followed by short foot approach; local transport from Na Baan."
     }
   ]
 }
