@@ -1,0 +1,41 @@
+{
+  "motorcycle": {
+    "model": "Honda ADV 350 RoadSync",
+    "rental_provider": "BKKBIKE",
+    "pickup": {
+      "place": "BKKBIKE Bang Chak",
+      "date": "2027-01-01",
+      "time": "12:00"
+    },
+    "return": {
+      "place": "BKKBIKE Bang Chak",
+      "date": "2027-01-09",
+      "time": "12:00"
+    },
+    "rental_days": 8,
+    "price_per_day_thb": 945,
+    "rental_subtotal_thb": 7560,
+    "delivery_collection_thb": 960,
+    "total_with_vat_thb": 8520,
+    "deposit_thb": 5000,
+    "included": [
+      "two helmets",
+      "anti-vibration phone holder"
+    ],
+    "status": "confirmed"
+  },
+  "must_confirm_with_provider": [
+    "permission to ride outside Bangkok into Chonburi, Rayong and Chanthaburi",
+    "mileage allowance and excess mileage fees",
+    "insurance: own damage, third-party liability, passenger cover, exclusions and deductible",
+    "roadside assistance and recovery/towing",
+    "written approval for overnight parking in Ban Phe while visiting Koh Samet"
+  ],
+  "riding_rules": [
+    "Do not route motorcycle onto Motorway 7.",
+    "Avoid elevated roads and expressways where motorcycles are prohibited.",
+    "Google Maps car directions are not proof that a road is motorcycle-legal.",
+    "Keep island ferries separate from road mileage; do not carry rental motorcycle to islands without written approval."
+  ],
+  "licensing": "Verify valid national motorcycle category A licence and appropriate International Driving Permit, plus insurance eligibility for 350cc and passenger."
+}
