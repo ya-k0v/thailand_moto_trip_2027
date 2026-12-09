@@ -181,6 +181,42 @@
       "url": "https://thailandnavigator.com/places/tien-beach-ko-lan",
       "checked_on": "2026-12-09",
       "note": "Mapped coordinates 12.91905,100.76974; island road access followed by short foot approach; local transport from Na Baan."
+    },
+    {
+      "topic": "Indicative EUR/THB mid-market exchange rate, 9 Dec 2026",
+      "url": "https://wise.com/gb/currency-converter/eur-to-thb-rate/history/09-12-2026",
+      "checked_on": "2026-12-09",
+      "note": "1 EUR = 36.885 THB; conversion reference only."
+    },
+    {
+      "topic": "Indicative THB/RUB mid-market exchange rate, 9 Dec 2026",
+      "url": "https://www.forexinvestors.com/exchange-rates/rub-to-thb/",
+      "checked_on": "2026-12-09",
+      "note": "1 THB approximately 2.4419 RUB; exchange provider spread not included."
+    },
+    {
+      "topic": "Eastern Thailand road trip time reference",
+      "url": "https://thailandaddict.com/en/rayong-chanthaburi-eastern-plan",
+      "checked_on": "2026-12-09",
+      "note": "Bangkok–Bang Saen around 1.5 h; coastal intercity driving estimates; our plan adds time for scooter routing, non-motorway roads, stops and traffic."
+    },
+    {
+      "topic": "Koh Larn ferry duration and island-day example",
+      "url": "https://www.thailandaddict.com/en/chonburi-rayong-plan",
+      "checked_on": "2026-12-09",
+      "note": "Passenger ferry Bali Hai–Koh Larn around 40–45 min each way; schedule and last return ferry must be checked."
+    },
+    {
+      "topic": "Rayong Marriott Resort & Spa exact postal address",
+      "url": "https://www.marriott.com/en-us/hotels/bkkrr-rayong-marriott-resort-and-spa/overview/",
+      "checked_on": "2026-12-09",
+      "note": "Official address 99/5 Moo 2, Pae-Klaeng-Kram Road, Chakphong, Klaeng, Rayong 21190; free on-site parking."
+    },
+    {
+      "topic": "Hotel location addresses for Google Maps direct links",
+      "url": "https://www.google.com/maps",
+      "checked_on": "2026-12-09",
+      "note": "Map links use the named hotel plus its postal address. Where the Leaflet overview marker is approximate, Google Maps resolves the named business search to the property listing."
     }
   ]
 }
