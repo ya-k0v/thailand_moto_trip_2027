@@ -1,0 +1,49 @@
+{
+  "places": [
+    {
+      "name": "Koh Larn",
+      "kind": "island_beach",
+      "day": 2
+    },
+    {
+      "name": "Nong Nooch Tropical Garden",
+      "kind": "garden",
+      "day": 3
+    },
+    {
+      "name": "Khao Chamao Waterfall",
+      "kind": "waterfall_national_park",
+      "day": 4
+    },
+    {
+      "name": "Tung Prong Thong",
+      "kind": "mangrove",
+      "day": 5
+    },
+    {
+      "name": "Koh Samet / Ao Prao",
+      "kind": "island_beach",
+      "day": 5
+    },
+    {
+      "name": "Chanthaboon Waterfront",
+      "kind": "historic_district",
+      "day": 6
+    },
+    {
+      "name": "Namtok Phlio Waterfall",
+      "kind": "waterfall",
+      "day": 7
+    },
+    {
+      "name": "Khung Kraben Bay Royal Development Study Center",
+      "kind": "mangrove",
+      "day": 7
+    },
+    {
+      "name": "Noen Nangphaya Viewpoint",
+      "kind": "viewpoint",
+      "day": 7
+    }
+  ]
+}
