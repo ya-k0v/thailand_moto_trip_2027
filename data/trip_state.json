@@ -1,0 +1,218 @@
+{
+  "project": "Thailand Moto Trip 2027",
+  "language": "ru",
+  "trip_dates": {
+    "start": "2027-01-01",
+    "end": "2027-01-09",
+    "travelers": 2,
+    "nights": 8
+  },
+  "status": "planning",
+  "route_direction": "east",
+  "route_summary": [
+    "Bangkok",
+    "Pattaya",
+    "Koh Larn",
+    "Bang Saray",
+    "Rayong",
+    "Koh Samet",
+    "Chanthaburi",
+    "Bangkok"
+  ],
+  "motorcycle": {
+    "model": "Honda ADV 350 RoadSync",
+    "color": "black metallic",
+    "rental_company": "BKKBIKE",
+    "pickup": {
+      "location": "BKKBIKE Bang Chak",
+      "date": "2027-01-01",
+      "time": "12:00"
+    },
+    "return": {
+      "location": "BKKBIKE Bang Chak",
+      "date": "2027-01-09",
+      "time": "12:00"
+    },
+    "daily_rate_thb": 945,
+    "rental_days": 8,
+    "rental_subtotal_thb": 7560,
+    "delivery_and_collection_thb": 960,
+    "total_with_vat_thb": 8520,
+    "refundable_deposit_thb": 5000,
+    "included": [
+      "2 helmets",
+      "anti-vibration phone mount"
+    ],
+    "status": "confirmed",
+    "conditions_to_verify": [
+      "written permission for travel to Chonburi, Rayong and Chanthaburi",
+      "mileage limit and excess mileage fees",
+      "insurance coverage, exclusions and deductible",
+      "roadside assistance and towing",
+      "permission to leave motorcycle at Ban Phe while visiting Koh Samet",
+      "valid motorcycle licence category A and suitable IDP; passenger and 350cc insurance coverage"
+    ]
+  },
+  "accommodation": [
+    {
+      "date": "2027-01-01",
+      "night": 1,
+      "name": "Royal Cliff Grand Hotel Pattaya",
+      "location": "Pattaya",
+      "status": "proposed",
+      "price_min_thb": 8700,
+      "price_max_thb": 9400,
+      "price_basis": "estimate per room per night for two"
+    },
+    {
+      "date": "2027-01-02",
+      "night": 2,
+      "name": "Amari Pattaya",
+      "location": "Pattaya",
+      "status": "proposed",
+      "price_min_thb": 4800,
+      "price_max_thb": 6500,
+      "price_basis": "estimate per room per night for two"
+    },
+    {
+      "date": "2027-01-03",
+      "night": 3,
+      "name": "U Pattaya",
+      "location": "Bang Saray",
+      "status": "proposed",
+      "price_min_thb": 5400,
+      "price_max_thb": 6500,
+      "price_basis": "estimate per room per night for two"
+    },
+    {
+      "date": "2027-01-04",
+      "night": 4,
+      "name": "Rayong Marriott Resort & Spa",
+      "location": "Rayong",
+      "status": "proposed",
+      "price_min_thb": 4000,
+      "price_max_thb": 6500,
+      "price_basis": "rough estimate; exact date availability not confirmed"
+    },
+    {
+      "date": "2027-01-05",
+      "night": 5,
+      "name": "Le Vimarn Cottages & Spa",
+      "location": "Ao Prao, Koh Samet",
+      "status": "proposed",
+      "price_min_thb": 9900,
+      "price_max_thb": null,
+      "price_basis": "published promotion from price; exact availability and inclusions to reconfirm"
+    },
+    {
+      "date": "2027-01-06",
+      "night": 6,
+      "name": "Maneechan Resort",
+      "location": "Chanthaburi",
+      "status": "proposed",
+      "price_min_thb": 2200,
+      "price_max_thb": 2500,
+      "price_basis": "estimate per room per night for two"
+    },
+    {
+      "date": "2027-01-07",
+      "night": 7,
+      "name": "Peggy's Cove Resort",
+      "location": "Chanthaburi coast",
+      "status": "proposed",
+      "price_min_thb": 1600,
+      "price_max_thb": 2000,
+      "price_basis": "estimate per room per night for two"
+    },
+    {
+      "date": "2027-01-08",
+      "night": 8,
+      "name": "Hotel Amber Sukhumvit 85",
+      "location": "Bangkok",
+      "status": "proposed",
+      "price_min_thb": 1700,
+      "price_max_thb": 2600,
+      "price_basis": "estimate per room per night for two"
+    }
+  ],
+  "places": [
+    {
+      "name": "Koh Larn",
+      "date": "2027-01-02",
+      "type": "island_beach",
+      "status": "proposed"
+    },
+    {
+      "name": "Nong Nooch Tropical Garden",
+      "date": "2027-01-03",
+      "type": "garden",
+      "status": "proposed"
+    },
+    {
+      "name": "Khao Chamao Waterfall",
+      "date": "2027-01-04",
+      "type": "waterfall_national_park",
+      "status": "proposed"
+    },
+    {
+      "name": "Tung Prong Thong",
+      "date": "2027-01-05",
+      "type": "mangrove",
+      "status": "proposed"
+    },
+    {
+      "name": "Koh Samet / Ao Prao",
+      "date": "2027-01-05",
+      "type": "island_beach",
+      "status": "proposed"
+    },
+    {
+      "name": "Chanthaboon Waterfront",
+      "date": "2027-01-06",
+      "type": "historic_district",
+      "status": "proposed"
+    },
+    {
+      "name": "Namtok Phlio Waterfall",
+      "date": "2027-01-07",
+      "type": "waterfall",
+      "status": "proposed"
+    },
+    {
+      "name": "Khung Kraben Bay Royal Development Study Center",
+      "date": "2027-01-07",
+      "type": "mangrove",
+      "status": "proposed"
+    },
+    {
+      "name": "Noen Nangphaya Viewpoint",
+      "date": "2027-01-07",
+      "type": "viewpoint",
+      "status": "proposed"
+    }
+  ],
+  "budget": {
+    "currency": "THB",
+    "hotel_estimate_min_thb": 38000,
+    "hotel_estimate_max_thb": 46000,
+    "rental_total_thb": 8520,
+    "refundable_deposit_thb": 5000,
+    "exchange_rate_rub_per_thb": 2.43869,
+    "exchange_rate_checked": "2026-12-09",
+    "exchange_rate_status": "historical snapshot; refresh before use",
+    "exclusions": [
+      "food",
+      "fuel",
+      "ferries",
+      "park fees",
+      "parking",
+      "activities"
+    ]
+  },
+  "critical_notes": [
+    "All 8 hotels are proposed, not confirmed bookings.",
+    "Motorcycle must not be routed onto Motorway 7 or roads prohibited to motorcycles.",
+    "Island transfers are separate from road mileage.",
+    "Road distances shown in the existing HTML are rough estimates, not verified motorcycle routing."
+  ]
+}
