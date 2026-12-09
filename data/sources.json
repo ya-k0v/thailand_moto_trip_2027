@@ -1,0 +1,18 @@
+{
+  "last_reviewed": "2026-12-09",
+  "policy": "Record exact URL, checked date, claim supported, and confidence for all time-sensitive information. Historical search snippets are not current confirmations.",
+  "sources": [
+    {
+      "topic": "GitHub Pages deployment workflow",
+      "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site",
+      "checked_on": "2026-12-09",
+      "note": "Official docs describe Actions-based publishing using checkout, artifact upload and deploy-pages."
+    },
+    {
+      "topic": "BKKBIKE rental and terms",
+      "url": "https://bkkbike.com/ru/faq",
+      "checked_on": "2026-12-09",
+      "note": "FAQ previously reviewed; obtain written confirmation for trip-specific mileage, insurance and geographic coverage."
+    }
+  ]
+}
