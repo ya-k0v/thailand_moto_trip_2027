@@ -515,5 +515,509 @@
       }
     ],
     "note": "Station pins are planning references, not mandatory stops; use live navigation and refuel when tank is near half. Confirm station operating status and Gasohol 95 availability."
+  },
+  "time_estimates_basis": "Planning estimates for Honda ADV 350; driving times include moderate traffic buffer, sightseeing time shown separately. No motorcycle-specific live routing provider was available at update time; exclude Motorway 7 and prohibited elevated roads.",
+  "daily_timing": [
+    {
+      "day": 1,
+      "date": "2027-01-01",
+      "ride_time_min": "3 h 10 min",
+      "ride_time_max": "4 h 25 min",
+      "whole_day_min": "5 h 30 min",
+      "whole_day_max": "7 h",
+      "stages": [
+        {
+          "from": "BKKBIKE Bang Chak",
+          "to": "Bang Saen Beach",
+          "time": "2 h–2 h 40 min"
+        },
+        {
+          "from": "Bang Saen Beach",
+          "to": "Khao Sam Muk",
+          "time": "15–25 min"
+        },
+        {
+          "from": "Khao Sam Muk",
+          "to": "Pattaya",
+          "time": "55–80 min"
+        }
+      ],
+      "visit_time": "1 h–1 h 30 min; plus bike pickup/inspection 30 min",
+      "suggested_departure": "12:30 after 12:00 pickup",
+      "suggested_arrival": "18:00–19:30"
+    },
+    {
+      "day": 2,
+      "date": "2027-01-02",
+      "ride_time_min": "20 min",
+      "ride_time_max": "40 min",
+      "whole_day_min": "6 h",
+      "whole_day_max": "8 h",
+      "stages": [
+        {
+          "from": "Pattaya hotel",
+          "to": "Bali Hai Pier",
+          "time": "10–20 min by motorcycle"
+        },
+        {
+          "from": "Bali Hai Pier",
+          "to": "Na Baan Pier",
+          "time": "40–45 min ferry each way"
+        },
+        {
+          "from": "Na Baan Pier",
+          "to": "Tawaen / Tien Beach",
+          "time": "15–30 min local songthaew each way"
+        }
+      ],
+      "visit_time": "3–4 h beach and lunch; allow 20–40 min waiting each ferry leg",
+      "suggested_departure": "09:00–10:00",
+      "suggested_arrival": "16:30–18:00"
+    },
+    {
+      "day": 3,
+      "date": "2027-01-03",
+      "ride_time_min": "1 h 5 min",
+      "ride_time_max": "1 h 40 min",
+      "whole_day_min": "5 h",
+      "whole_day_max": "6 h 30 min",
+      "stages": [
+        {
+          "from": "Pattaya",
+          "to": "Khao Chi Chan",
+          "time": "35–50 min"
+        },
+        {
+          "from": "Khao Chi Chan",
+          "to": "Nong Nooch",
+          "time": "15–25 min"
+        },
+        {
+          "from": "Nong Nooch",
+          "to": "U Pattaya",
+          "time": "15–25 min"
+        }
+      ],
+      "visit_time": "Khao Chi Chan 30–45 min; Nong Nooch 3–4 h",
+      "suggested_departure": "09:00",
+      "suggested_arrival": "15:00–16:30"
+    },
+    {
+      "day": 4,
+      "date": "2027-01-04",
+      "ride_time_min": "3 h 20 min",
+      "ride_time_max": "4 h 50 min",
+      "whole_day_min": "7 h",
+      "whole_day_max": "9 h",
+      "stages": [
+        {
+          "from": "U Pattaya",
+          "to": "Sattahip coast",
+          "time": "20–35 min"
+        },
+        {
+          "from": "Sattahip",
+          "to": "Khao Chamao",
+          "time": "1 h 45 min–2 h 30 min"
+        },
+        {
+          "from": "Khao Chamao",
+          "to": "Rayong Marriott",
+          "time": "1 h 15 min–1 h 45 min"
+        }
+      ],
+      "visit_time": "Sattahip 45–60 min; waterfall 2–3 h",
+      "suggested_departure": "07:00–08:00",
+      "suggested_arrival": "16:00–18:00"
+    },
+    {
+      "day": 5,
+      "date": "2027-01-05",
+      "ride_time_min": "1 h 15 min",
+      "ride_time_max": "1 h 45 min",
+      "whole_day_min": "4 h 30 min",
+      "whole_day_max": "6 h 30 min",
+      "stages": [
+        {
+          "from": "Rayong Marriott",
+          "to": "Tung Prong Thong",
+          "time": "35–50 min"
+        },
+        {
+          "from": "Tung Prong Thong",
+          "to": "Ban Phe Pier",
+          "time": "40–55 min"
+        },
+        {
+          "from": "Ban Phe",
+          "to": "Koh Samet",
+          "time": "30–45 min ferry plus wait and local transfer"
+        }
+      ],
+      "visit_time": "Mangrove boardwalk 1–1.5 h; pier/parking/ferry waits 45–60 min",
+      "suggested_departure": "08:30–09:00",
+      "suggested_arrival": "14:00–16:00"
+    },
+    {
+      "day": 6,
+      "date": "2027-01-06",
+      "ride_time_min": "2 h 35 min",
+      "ride_time_max": "3 h 35 min",
+      "whole_day_min": "6 h 30 min",
+      "whole_day_max": "8 h 30 min",
+      "stages": [
+        {
+          "from": "Koh Samet",
+          "to": "Ban Phe",
+          "time": "1 h–1 h 30 min ferry, wait and transfer"
+        },
+        {
+          "from": "Ban Phe",
+          "to": "Mae Phim",
+          "time": "30–45 min"
+        },
+        {
+          "from": "Mae Phim",
+          "to": "Chao Lao",
+          "time": "1 h 30 min–2 h"
+        },
+        {
+          "from": "Chao Lao",
+          "to": "Chanthaburi",
+          "time": "35–50 min"
+        }
+      ],
+      "visit_time": "Mae Phim 30–60 min; Chao Lao 45–60 min; Chanthaboon 1–1.5 h",
+      "suggested_departure": "08:00",
+      "suggested_arrival": "16:00–17:30"
+    },
+    {
+      "day": 7,
+      "date": "2027-01-07",
+      "ride_time_min": "2 h 35 min",
+      "ride_time_max": "3 h 35 min",
+      "whole_day_min": "6 h",
+      "whole_day_max": "8 h",
+      "stages": [
+        {
+          "from": "Chanthaburi",
+          "to": "Namtok Phlio",
+          "time": "25–35 min"
+        },
+        {
+          "from": "Phlio",
+          "to": "Khung Kraben",
+          "time": "1 h 10 min–1 h 35 min"
+        },
+        {
+          "from": "Khung Kraben",
+          "to": "Noen Nangphaya",
+          "time": "15–25 min"
+        },
+        {
+          "from": "Noen Nangphaya",
+          "to": "Bengees",
+          "time": "45–60 min"
+        }
+      ],
+      "visit_time": "Phlio 1.5–2 h; Khung Kraben 45–75 min; viewpoint 20–30 min",
+      "suggested_departure": "08:00",
+      "suggested_arrival": "16:00–17:30"
+    },
+    {
+      "day": 8,
+      "date": "2027-01-08",
+      "ride_time_min": "4 h",
+      "ride_time_max": "5 h 25 min",
+      "whole_day_min": "6 h 30 min",
+      "whole_day_max": "8 h 30 min",
+      "stages": [
+        {
+          "from": "Bengees",
+          "to": "Rayong Botanical Garden",
+          "time": "15–25 min"
+        },
+        {
+          "from": "Botanical Garden",
+          "to": "Yom Chinda",
+          "time": "45–60 min"
+        },
+        {
+          "from": "Yom Chinda",
+          "to": "Bangkok",
+          "time": "3–4 h; no Motorway 7"
+        }
+      ],
+      "visit_time": "Botanical Garden 1–1.5 h; Yom Chinda/meal 1–1.5 h",
+      "suggested_departure": "07:00",
+      "suggested_arrival": "16:00–18:00"
+    },
+    {
+      "day": 9,
+      "date": "2027-01-09",
+      "ride_time_min": "15 min",
+      "ride_time_max": "30 min",
+      "whole_day_min": "40 min",
+      "whole_day_max": "70 min",
+      "stages": [
+        {
+          "from": "Hotel Amber Sukhumvit 85",
+          "to": "BKKBIKE Bang Chak",
+          "time": "15–30 min"
+        }
+      ],
+      "visit_time": "20–40 min for vehicle inspection and return",
+      "suggested_departure": "10:30",
+      "suggested_arrival": "before 12:00"
+    }
+  ],
+  "map_points": [
+    {
+      "name": "BKKBIKE Bang Chak",
+      "coordinates_lat_lon": [
+        13.697,
+        100.604
+      ],
+      "google_maps_query": "BKKBIKE Bang Chak, Bangkok, Thailand",
+      "accuracy": "coordinate"
+    },
+    {
+      "name": "Bang Saen Beach",
+      "coordinates_lat_lon": [
+        13.285,
+        100.91
+      ],
+      "accuracy": "approximate"
+    },
+    {
+      "name": "Khao Sam Muk Viewpoint",
+      "coordinates_lat_lon": [
+        13.315,
+        100.91
+      ],
+      "accuracy": "approximate"
+    },
+    {
+      "name": "Pattaya guesthouse search area",
+      "coordinates_lat_lon": [
+        12.925,
+        100.858
+      ],
+      "google_maps_query": "Pattaya budget guesthouse, Pattaya, Thailand",
+      "accuracy": "area only; exact guesthouse not selected"
+    },
+    {
+      "name": "Bali Hai Pier",
+      "coordinates_lat_lon": [
+        12.928,
+        100.871
+      ],
+      "accuracy": "approximate"
+    },
+    {
+      "name": "Tawaen Beach, Koh Larn",
+      "coordinates_lat_lon": [
+        12.9254,
+        100.77809
+      ],
+      "accuracy": "approximate"
+    },
+    {
+      "name": "B2 Jomtien Pattaya Boutique & Budget Hotel",
+      "coordinates_lat_lon": [
+        12.8716,
+        100.9025
+      ],
+      "google_maps_query": "B2 Jomtien Pattaya Boutique & Budget Hotel, 65/22 Soi Na Jom Tien 2, Na Chom Thian, Chon Buri, Thailand",
+      "accuracy": "map marker approximate; Google Maps query resolves named property"
+    },
+    {
+      "name": "Khao Chi Chan",
+      "coordinates_lat_lon": [
+        12.765,
+        100.965
+      ],
+      "accuracy": "approximate"
+    },
+    {
+      "name": "Nong Nooch Tropical Garden",
+      "coordinates_lat_lon": [
+        12.765,
+        100.933
+      ],
+      "accuracy": "approximate"
+    },
+    {
+      "name": "U Pattaya Hotel",
+      "coordinates_lat_lon": [
+        12.768,
+        100.897
+      ],
+      "google_maps_query": "U Pattaya Hotel, 70/14 Moo 8, Bang Sare, Sattahip, Chon Buri, Thailand",
+      "accuracy": "map marker approximate; Google Maps query resolves named property"
+    },
+    {
+      "name": "Sattahip coast",
+      "coordinates_lat_lon": [
+        12.66,
+        100.89
+      ],
+      "accuracy": "area marker"
+    },
+    {
+      "name": "Khao Chamao Waterfall",
+      "coordinates_lat_lon": [
+        12.982,
+        101.685
+      ],
+      "accuracy": "approximate"
+    },
+    {
+      "name": "Rayong Marriott Resort & Spa",
+      "coordinates_lat_lon": [
+        12.635,
+        101.542
+      ],
+      "google_maps_query": "Rayong Marriott Resort & Spa, 99/5 Moo 2, Pae-Klaeng-Kram Road, Chakphong, Klaeng, Rayong, Thailand",
+      "accuracy": "map marker approximate; Google Maps query resolves named property"
+    },
+    {
+      "name": "Tung Prong Thong",
+      "coordinates_lat_lon": [
+        12.711,
+        101.694
+      ],
+      "accuracy": "approximate"
+    },
+    {
+      "name": "Ban Phe Pier",
+      "coordinates_lat_lon": [
+        12.626,
+        101.436
+      ],
+      "accuracy": "approximate"
+    },
+    {
+      "name": "Samed Tubtim Resort",
+      "coordinates_lat_lon": [
+        12.56778,
+        101.45472
+      ],
+      "google_maps_query": "Samed Tubtim Resort, 13/15 Moo 4, Koh Samet, Phe, Rayong, Thailand",
+      "accuracy": "resort-area marker; Google Maps query resolves property"
+    },
+    {
+      "name": "Laem Mae Phim Beach",
+      "coordinates_lat_lon": [
+        12.647,
+        101.622
+      ],
+      "accuracy": "approximate"
+    },
+    {
+      "name": "Chao Lao Beach",
+      "coordinates_lat_lon": [
+        12.55,
+        101.97
+      ],
+      "accuracy": "approximate"
+    },
+    {
+      "name": "Rangsiya Boutique Hotel",
+      "coordinates_lat_lon": [
+        12.61,
+        102.107
+      ],
+      "google_maps_query": "Rangsiya Boutique Hotel, 36/1 Witchaya Alley, Wat Mai, Chanthaburi, Thailand",
+      "accuracy": "map marker approximate; Google Maps query resolves named property"
+    },
+    {
+      "name": "Chanthaboon Waterfront",
+      "coordinates_lat_lon": [
+        12.611,
+        102.113
+      ],
+      "accuracy": "approximate"
+    },
+    {
+      "name": "Namtok Phlio Waterfall",
+      "coordinates_lat_lon": [
+        12.523,
+        102.179
+      ],
+      "accuracy": "approximate"
+    },
+    {
+      "name": "Khung Kraben Bay",
+      "coordinates_lat_lon": [
+        12.581,
+        101.986
+      ],
+      "accuracy": "approximate"
+    },
+    {
+      "name": "Noen Nangphaya Viewpoint",
+      "coordinates_lat_lon": [
+        12.55,
+        101.925
+      ],
+      "accuracy": "approximate"
+    },
+    {
+      "name": "Bengees Pool Bungalows",
+      "coordinates_lat_lon": [
+        12.669824,
+        101.643637
+      ],
+      "google_maps_query": "Bengees Pool Bungalows, 12.669824, 101.643637",
+      "accuracy": "property coordinates"
+    },
+    {
+      "name": "Rayong Botanical Garden",
+      "coordinates_lat_lon": [
+        12.64917,
+        101.54861
+      ],
+      "accuracy": "approximate"
+    },
+    {
+      "name": "Yom Chinda Road",
+      "coordinates_lat_lon": [
+        12.67792,
+        101.28071
+      ],
+      "accuracy": "approximate"
+    },
+    {
+      "name": "Hotel Amber Sukhumvit 85",
+      "coordinates_lat_lon": [
+        13.699,
+        100.608
+      ],
+      "google_maps_query": "Hotel Amber Sukhumvit 85, 8 Sukhumvit 85 Alley, Bang Chak, Bangkok, Thailand",
+      "accuracy": "map marker approximate; Google Maps query resolves named property"
+    },
+    {
+      "name": "Na Baan Pier, Koh Larn",
+      "coordinates_lat_lon": [
+        12.9224635,
+        100.7901561
+      ],
+      "accuracy": "approximate"
+    },
+    {
+      "name": "Tien Beach, Koh Larn",
+      "coordinates_lat_lon": [
+        12.91905,
+        100.76974
+      ],
+      "accuracy": "approximate"
+    }
+  ],
+  "currency_reference": {
+    "checked_on": "2026-12-09",
+    "thb_per_eur": 36.885,
+    "rub_per_thb": 2.4419,
+    "source_note": "Mid-market reference rates; cash/card exchange spreads not included."
   }
 }
