@@ -121,6 +121,48 @@
       "url": "https://mapcarta.com/W721770326",
       "checked_on": "2026-12-09",
       "note": "OpenStreetMap-based listing gives coordinates 12.9436,100.90365; local business listing 4.2/5 from 756 reviews."
+    },
+    {
+      "topic": "U Pattaya review score and parking",
+      "url": "https://www.booking.com/hotel/th/u-pattaya.html",
+      "checked_on": "2026-12-09",
+      "note": "Booking.com shows 8.9/10 from 578 reviews; free on-site parking, pool, beachfront, value score 8.5."
+    },
+    {
+      "topic": "B2 Jomtien review score",
+      "url": "https://www.booking.com/hotel/th/po-b2-jomtien-pattaya-boutique-budget-hotel.html",
+      "checked_on": "2026-12-09",
+      "note": "Booking.com listing shows 7.9/10 from 8,276 external aggregated reviews; explicitly not first-party Booking.com reviews."
+    },
+    {
+      "topic": "Rayong Marriott review score",
+      "url": "https://www.booking.com/hotel/th/rayong-marriott-resort-and-spa.html",
+      "checked_on": "2026-12-09",
+      "note": "Booking.com shows 8.4/10 from 595 reviews; value score 8.2, free on-site parking, 3 pools."
+    },
+    {
+      "topic": "Tubtim Resort review score and bungalow details",
+      "url": "https://www.booking.com/hotel/th/tubtim-resort-2.html",
+      "checked_on": "2026-12-09",
+      "note": "Booking.com shows 8.4/10 from 1,041 reviews; location 9.4, value 8.3; Thai-style wooden bungalows on Tubtim Beach."
+    },
+    {
+      "topic": "Rangsiya Boutique Hotel review score",
+      "url": "https://www.booking.com/hotel/th/po-rangsiya-boutique-hotel.en-gb.html",
+      "checked_on": "2026-12-09",
+      "note": "Booking.com displays 9.1/10 from 1,575 external aggregated reviews, not first-party Booking.com reviews."
+    },
+    {
+      "topic": "Bengees Pool Bungalows Google Hotels reviews and facilities",
+      "url": "https://www.google.ru/travel/hotels/entity/ChkIyq-q3JD5hsJcGg0vZy8xMWhidjlxc2d2EAE",
+      "checked_on": "2026-12-09",
+      "note": "Google Hotels 4.9/5 from 99 reviews; pool, air conditioning and free parking listed."
+    },
+    {
+      "topic": "Hotel Amber Sukhumvit 85 review score",
+      "url": "https://www.booking.com/hotel/th/at-mind-executive-suites.html",
+      "checked_on": "2026-12-09",
+      "note": "Booking.com shows 8.7/10 from 1,470 reviews; cleanliness 9.1, value 8.9."
     }
   ]
 }
